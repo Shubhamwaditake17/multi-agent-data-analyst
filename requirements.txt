@@ -1,0 +1,15 @@
+streamlit>=1.50
+pandas>=2.1
+numpy>=1.26
+duckdb>=1.0
+plotly>=5.20
+langgraph>=0.2
+langchain-core>=0.3
+langchain-google-genai>=2.0
+langchain-groq>=0.2
+qdrant-client>=1.10
+fastembed>=0.3
+pydantic>=2.5
+fastapi>=0.110
+uvicorn>=0.29
+python-dotenv>=1.0

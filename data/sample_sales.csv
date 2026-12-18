@@ -1,0 +1,1201 @@
+order_id,order_date,region,country,category,product,customer_segment,sales_channel,quantity,unit_price,discount,revenue,cost,profit
+ORD-10001,2024-01-04,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,2,17.5,0.0,35.0,16.2,18.8
+ORD-10002,2024-01-04,Europe,France,Electronics,Smart Watch,Corporate,Online,3,249.9,0.1,674.73,483.6,191.13
+ORD-10003,2024-01-04,North America,Canada,Office Supplies,Desk Organizer,Corporate,Retail,1,31.98,0.05,30.38,16.0,14.38
+ORD-10004,2024-01-04,Asia Pacific,Australia,Software,Security Plan,Small Business,Online,4,311.1,0.15,1057.74,384.0,673.74
+ORD-10005,2024-01-04,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Retail,3,18.83,0.0,56.49,24.3,32.19
+ORD-10006,2024-01-05,North America,United States,Electronics,Laptop Pro,Small Business,Online,3,1253.34,0.0,3760.02,2592.0,1168.02
+ORD-10007,2024-01-06,Europe,Germany,Electronics,Laptop Pro,Consumer,Partner,5,1198.47,0.0,5992.35,4320.0,1672.35
+ORD-10008,2024-01-06,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,2,17.01,0.0,34.02,16.2,17.82
+ORD-10009,2024-01-06,Europe,Germany,Furniture,Ergo Chair,Consumer,Retail,5,320.2,0.05,1520.95,1105.0,415.95
+ORD-10010,2024-01-06,Latin America,Brazil,Furniture,Ergo Chair,Consumer,Online,3,343.58,0.0,1030.74,663.0,367.74
+ORD-10011,2024-01-07,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Online,2,18.5,0.15,31.45,16.2,15.25
+ORD-10012,2024-01-08,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Online,3,18.26,0.0,54.78,24.3,30.48
+ORD-10013,2024-01-08,Asia Pacific,Japan,Office Supplies,Desk Organizer,Small Business,Retail,5,32.3,0.2,129.2,80.0,49.2
+ORD-10014,2024-01-09,Europe,Germany,Office Supplies,Desk Organizer,Small Business,Online,3,32.5,0.0,97.5,48.0,49.5
+ORD-10015,2024-01-09,Asia Pacific,Japan,Office Supplies,Desk Organizer,Consumer,Retail,2,31.71,0.2,50.74,32.0,18.74
+ORD-10016,2024-01-11,North America,Canada,Furniture,Bookshelf,Consumer,Online,2,173.93,0.0,347.86,216.0,131.86
+ORD-10017,2024-01-11,North America,United States,Software,Security Plan,Consumer,Partner,2,314.76,0.2,503.62,192.0,311.62
+ORD-10018,2024-01-11,Europe,France,Office Supplies,Notebook Pack,Consumer,Partner,2,18.8,0.15,31.96,16.2,15.76
+ORD-10019,2024-01-11,Asia Pacific,Japan,Electronics,Laptop Pro,Consumer,Online,2,1211.89,0.15,2060.21,1728.0,332.21
+ORD-10020,2024-01-12,North America,United States,Electronics,Smart Watch,Consumer,Retail,3,259.66,0.1,701.08,483.6,217.48
+ORD-10021,2024-01-14,Europe,United Kingdom,Software,Analytics Suite,Corporate,Partner,2,899.49,0.2,1439.18,540.0,899.18
+ORD-10022,2024-01-14,Asia Pacific,India,Office Supplies,Notebook Pack,Consumer,Online,3,18.26,0.1,49.3,24.3,25.0
+ORD-10023,2024-01-15,Europe,Germany,Electronics,Smart Watch,Corporate,Online,1,264.94,0.05,251.69,161.2,90.49
+ORD-10024,2024-01-16,North America,United States,Software,Security Plan,Small Business,Partner,5,311.84,0.05,1481.24,480.0,1001.24
+ORD-10025,2024-01-16,North America,United States,Office Supplies,Ink Cartridge,Corporate,Retail,4,62.44,0.05,237.27,148.48,88.79
+ORD-10026,2024-01-17,Europe,United Kingdom,Software,Analytics Suite,Corporate,Partner,4,932.66,0.1,3357.58,1080.0,2277.58
+ORD-10027,2024-01-17,Latin America,Mexico,Office Supplies,Ink Cartridge,Consumer,Online,1,63.63,0.0,63.63,37.12,26.51
+ORD-10028,2024-01-17,Asia Pacific,Japan,Electronics,Smart Watch,Small Business,Online,5,249.04,0.05,1182.94,806.0,376.94
+ORD-10029,2024-01-17,North America,Canada,Software,Security Plan,Consumer,Retail,3,283.97,0.05,809.31,288.0,521.31
+ORD-10030,2024-01-18,Latin America,Mexico,Software,Analytics Suite,Consumer,Retail,5,902.58,0.15,3835.97,1350.0,2485.97
+ORD-10031,2024-01-19,North America,United States,Electronics,Wireless Earbuds,Corporate,Online,3,150.14,0.05,427.9,247.5,180.4
+ORD-10032,2024-01-19,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Online,3,64.02,0.0,192.06,111.36,80.7
+ORD-10033,2024-01-19,North America,United States,Electronics,Laptop Pro,Small Business,Partner,4,1185.58,0.2,3793.86,3456.0,337.86
+ORD-10034,2024-01-22,North America,Canada,Electronics,Wireless Earbuds,Corporate,Retail,3,144.54,0.0,433.62,247.5,186.12
+ORD-10035,2024-01-23,Europe,Germany,Electronics,Wireless Earbuds,Consumer,Online,2,150.25,0.05,285.47,165.0,120.47
+ORD-10036,2024-01-24,North America,United States,Office Supplies,Desk Organizer,Consumer,Partner,2,33.09,0.1,59.56,32.0,27.56
+ORD-10037,2024-01-24,Latin America,Brazil,Furniture,Standing Desk,Small Business,Online,2,608.91,0.0,1217.82,830.8,387.02
+ORD-10038,2024-01-26,Europe,Germany,Electronics,Wireless Earbuds,Consumer,Online,1,153.27,0.1,137.94,82.5,55.44
+ORD-10039,2024-01-26,Europe,United Kingdom,Software,Security Plan,Consumer,Retail,3,301.02,0.0,903.06,288.0,615.06
+ORD-10040,2024-01-27,North America,United States,Office Supplies,Notebook Pack,Consumer,Retail,2,18.28,0.2,29.25,16.2,13.05
+ORD-10041,2024-01-27,Asia Pacific,Australia,Electronics,Laptop Pro,Corporate,Partner,2,1212.37,0.1,2182.27,1728.0,454.27
+ORD-10042,2024-01-28,Asia Pacific,India,Electronics,Smart Watch,Consumer,Retail,4,256.16,0.1,922.18,644.8,277.38
+ORD-10043,2024-01-28,Europe,France,Office Supplies,Desk Organizer,Consumer,Partner,5,31.71,0.15,134.77,80.0,54.77
+ORD-10044,2024-01-30,Europe,United Kingdom,Software,Security Plan,Consumer,Partner,2,313.1,0.0,626.2,192.0,434.2
+ORD-10045,2024-01-31,Latin America,Mexico,Electronics,4K Monitor,Corporate,Retail,4,406.93,0.0,1627.72,1176.0,451.72
+ORD-10046,2024-01-31,North America,Canada,Furniture,Bookshelf,Consumer,Online,5,173.28,0.0,866.4,540.0,326.4
+ORD-10047,2024-01-31,Latin America,Brazil,Electronics,Smart Watch,Consumer,Partner,4,268.04,0.05,1018.55,644.8,373.75
+ORD-10048,2024-01-31,Latin America,Brazil,Software,Analytics Suite,Small Business,Online,4,929.47,0.1,3346.09,1080.0,2266.09
+ORD-10049,2024-02-01,Europe,Germany,Office Supplies,Notebook Pack,Small Business,Online,3,18.23,0.05,51.96,24.3,27.66
+ORD-10050,2024-02-01,Europe,France,Software,Analytics Suite,Consumer,Retail,2,934.79,0.0,1869.58,540.0,1329.58
+ORD-10051,2024-02-01,North America,United States,Office Supplies,Ink Cartridge,Consumer,Retail,3,62.33,0.0,186.99,111.36,75.63
+ORD-10052,2024-02-02,North America,United States,Electronics,4K Monitor,Corporate,Online,6,434.49,0.1,2346.25,1764.0,582.25
+ORD-10053,2024-02-02,Europe,Germany,Furniture,Standing Desk,Consumer,Online,7,621.1,0.1,3912.93,2907.8,1005.13
+ORD-10054,2024-02-02,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Retail,1,144.72,0.0,144.72,82.5,62.22
+ORD-10055,2024-02-02,North America,Canada,Furniture,Ergo Chair,Consumer,Online,3,334.48,0.0,1003.44,663.0,340.44
+ORD-10056,2024-02-05,North America,Canada,Furniture,Standing Desk,Small Business,Retail,3,614.17,0.05,1750.38,1246.2,504.18
+ORD-10057,2024-02-06,North America,United States,Electronics,Laptop Pro,Small Business,Retail,2,1184.38,0.1,2131.88,1728.0,403.88
+ORD-10058,2024-02-07,North America,United States,Electronics,Laptop Pro,Consumer,Online,4,1188.41,0.1,4278.28,3456.0,822.28
+ORD-10059,2024-02-07,North America,United States,Electronics,Smart Watch,Corporate,Online,3,256.1,0.05,729.88,483.6,246.28
+ORD-10060,2024-02-08,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Retail,3,152.58,0.0,457.74,247.5,210.24
+ORD-10061,2024-02-08,North America,United States,Electronics,Smart Watch,Consumer,Partner,4,278.35,0.1,1002.06,644.8,357.26
+ORD-10062,2024-02-09,Asia Pacific,Australia,Electronics,4K Monitor,Corporate,Online,3,422.28,0.1,1140.16,882.0,258.16
+ORD-10063,2024-02-10,Europe,France,Office Supplies,Desk Organizer,Consumer,Online,3,33.29,0.0,99.87,48.0,51.87
+ORD-10064,2024-02-10,Asia Pacific,Australia,Software,Analytics Suite,Consumer,Online,1,865.46,0.1,778.91,270.0,508.91
+ORD-10065,2024-02-10,Europe,France,Electronics,4K Monitor,Corporate,Retail,3,430.26,0.0,1290.78,882.0,408.78
+ORD-10066,2024-02-11,Asia Pacific,Australia,Office Supplies,Notebook Pack,Consumer,Online,4,18.25,0.0,73.0,32.4,40.6
+ORD-10067,2024-02-12,Latin America,Mexico,Electronics,Wireless Earbuds,Corporate,Online,5,151.71,0.0,758.55,412.5,346.05
+ORD-10068,2024-02-12,North America,Canada,Electronics,Laptop Pro,Consumer,Online,2,1154.24,0.1,2077.63,1728.0,349.63
+ORD-10069,2024-02-14,Asia Pacific,Japan,Electronics,Smart Watch,Consumer,Partner,3,261.74,0.0,785.22,483.6,301.62
+ORD-10070,2024-02-16,North America,United States,Furniture,Bookshelf,Small Business,Online,1,186.29,0.2,149.03,108.0,41.03
+ORD-10071,2024-02-17,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Retail,6,63.93,0.0,383.58,222.72,160.86
+ORD-10072,2024-02-18,North America,United States,Furniture,Bookshelf,Consumer,Retail,3,179.95,0.15,458.87,324.0,134.87
+ORD-10073,2024-02-18,North America,United States,Office Supplies,Ink Cartridge,Small Business,Partner,3,65.44,0.1,176.69,111.36,65.33
+ORD-10074,2024-02-19,North America,Canada,Electronics,Smart Watch,Small Business,Online,2,262.65,0.0,525.3,322.4,202.9
+ORD-10075,2024-02-19,Europe,France,Office Supplies,Ink Cartridge,Corporate,Online,3,64.6,0.15,164.73,111.36,53.37
+ORD-10076,2024-02-21,Europe,United Kingdom,Software,Analytics Suite,Corporate,Retail,2,914.58,0.0,1829.16,540.0,1289.16
+ORD-10077,2024-02-22,Latin America,Brazil,Electronics,4K Monitor,Consumer,Retail,1,410.91,0.0,410.91,294.0,116.91
+ORD-10078,2024-02-22,North America,Canada,Furniture,Standing Desk,Consumer,Online,1,616.73,0.05,585.89,415.4,170.49
+ORD-10079,2024-02-25,Europe,France,Electronics,4K Monitor,Small Business,Partner,2,418.54,0.1,753.37,588.0,165.37
+ORD-10080,2024-02-25,Asia Pacific,India,Electronics,Laptop Pro,Corporate,Online,1,1279.85,0.0,1279.85,864.0,415.85
+ORD-10081,2024-02-26,Latin America,Mexico,Electronics,Laptop Pro,Small Business,Retail,2,1195.45,0.15,2032.27,1728.0,304.27
+ORD-10082,2024-02-27,Latin America,Mexico,Office Supplies,Notebook Pack,Consumer,Retail,1,17.97,0.1,16.17,8.1,8.07
+ORD-10083,2024-02-27,North America,Canada,Furniture,Bookshelf,Consumer,Online,2,171.91,0.0,343.82,216.0,127.82
+ORD-10084,2024-02-28,North America,United States,Office Supplies,Ink Cartridge,Consumer,Retail,2,63.66,0.15,108.22,74.24,33.98
+ORD-10085,2024-02-29,Europe,United Kingdom,Office Supplies,Ink Cartridge,Corporate,Online,2,65.11,0.05,123.71,74.24,49.47
+ORD-10086,2024-03-01,North America,Canada,Electronics,4K Monitor,Consumer,Partner,2,415.61,0.1,748.1,588.0,160.1
+ORD-10087,2024-03-02,Asia Pacific,Japan,Software,Analytics Suite,Corporate,Online,2,879.98,0.0,1759.96,540.0,1219.96
+ORD-10088,2024-03-02,North America,Canada,Software,Analytics Suite,Small Business,Partner,1,884.54,0.0,884.54,270.0,614.54
+ORD-10089,2024-03-02,North America,Canada,Electronics,Laptop Pro,Consumer,Partner,3,1229.5,0.1,3319.65,2592.0,727.65
+ORD-10090,2024-03-02,North America,Canada,Furniture,Bookshelf,Consumer,Partner,5,182.21,0.0,911.05,540.0,371.05
+ORD-10091,2024-03-03,North America,United States,Electronics,4K Monitor,Small Business,Retail,5,427.75,0.0,2138.75,1470.0,668.75
+ORD-10092,2024-03-03,North America,Canada,Furniture,Standing Desk,Corporate,Retail,1,641.32,0.05,609.25,415.4,193.85
+ORD-10093,2024-03-03,Europe,United Kingdom,Office Supplies,Ink Cartridge,Consumer,Retail,2,60.86,0.2,97.38,74.24,23.14
+ORD-10094,2024-03-04,Europe,United Kingdom,Electronics,Smart Watch,Corporate,Partner,4,273.31,0.0,1093.24,644.8,448.44
+ORD-10095,2024-03-05,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,1,17.31,0.0,17.31,8.1,9.21
+ORD-10096,2024-03-06,Latin America,Mexico,Furniture,Bookshelf,Corporate,Retail,5,173.65,0.1,781.43,540.0,241.43
+ORD-10097,2024-03-06,North America,United States,Software,Analytics Suite,Consumer,Retail,4,907.48,0.15,3085.43,1080.0,2005.43
+ORD-10098,2024-03-06,Asia Pacific,Australia,Electronics,4K Monitor,Consumer,Online,2,436.21,0.0,872.42,588.0,284.42
+ORD-10099,2024-03-07,Europe,United Kingdom,Electronics,4K Monitor,Small Business,Online,2,433.5,0.2,693.6,588.0,105.6
+ORD-10100,2024-03-07,Europe,Germany,Furniture,Standing Desk,Corporate,Online,3,618.24,0.15,1576.51,1246.2,330.31
+ORD-10101,2024-03-07,North America,United States,Furniture,Ergo Chair,Small Business,Retail,2,347.47,0.1,625.45,442.0,183.45
+ORD-10102,2024-03-07,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,1,148.81,0.2,119.05,82.5,36.55
+ORD-10103,2024-03-08,Europe,United Kingdom,Electronics,Smart Watch,Small Business,Online,3,276.07,0.2,662.57,483.6,178.97
+ORD-10104,2024-03-09,North America,United States,Software,Security Plan,Small Business,Online,6,307.43,0.0,1844.58,576.0,1268.58
+ORD-10105,2024-03-09,Asia Pacific,India,Office Supplies,Notebook Pack,Consumer,Online,3,17.8,0.05,50.73,24.3,26.43
+ORD-10106,2024-03-09,North America,United States,Software,Analytics Suite,Corporate,Online,3,895.77,0.1,2418.58,810.0,1608.58
+ORD-10107,2024-03-09,Asia Pacific,Japan,Software,Analytics Suite,Consumer,Partner,3,922.57,0.0,2767.71,810.0,1957.71
+ORD-10108,2024-03-10,North America,Canada,Furniture,Standing Desk,Corporate,Online,2,607.32,0.2,971.71,830.8,140.91
+ORD-10109,2024-03-10,North America,United States,Software,Security Plan,Consumer,Online,1,299.03,0.2,239.22,96.0,143.22
+ORD-10110,2024-03-10,Europe,France,Electronics,Laptop Pro,Consumer,Retail,2,1204.85,0.0,2409.7,1728.0,681.7
+ORD-10111,2024-03-10,Latin America,Brazil,Furniture,Ergo Chair,Corporate,Retail,2,328.33,0.0,656.66,442.0,214.66
+ORD-10112,2024-03-10,Latin America,Mexico,Furniture,Bookshelf,Corporate,Online,4,182.59,0.05,693.84,432.0,261.84
+ORD-10113,2024-03-11,Europe,United Kingdom,Furniture,Standing Desk,Corporate,Online,2,599.8,0.0,1199.6,830.8,368.8
+ORD-10114,2024-03-11,Europe,United Kingdom,Software,Analytics Suite,Corporate,Online,2,938.85,0.05,1783.82,540.0,1243.82
+ORD-10115,2024-03-13,Europe,France,Furniture,Ergo Chair,Consumer,Retail,2,332.68,0.1,598.82,442.0,156.82
+ORD-10116,2024-03-13,Asia Pacific,Australia,Electronics,4K Monitor,Corporate,Online,2,412.07,0.0,824.14,588.0,236.14
+ORD-10117,2024-03-15,North America,Canada,Electronics,4K Monitor,Consumer,Online,5,420.3,0.0,2101.5,1470.0,631.5
+ORD-10118,2024-03-16,Europe,Germany,Software,Security Plan,Small Business,Online,2,314.54,0.0,629.08,192.0,437.08
+ORD-10119,2024-03-17,Europe,United Kingdom,Office Supplies,Ink Cartridge,Consumer,Online,1,64.31,0.0,64.31,37.12,27.19
+ORD-10120,2024-03-17,Latin America,Mexico,Software,Analytics Suite,Corporate,Online,1,897.23,0.0,897.23,270.0,627.23
+ORD-10121,2024-03-18,Europe,France,Electronics,4K Monitor,Consumer,Online,2,407.6,0.0,815.2,588.0,227.2
+ORD-10122,2024-03-18,Europe,Germany,Office Supplies,Notebook Pack,Corporate,Retail,4,18.32,0.15,62.29,32.4,29.89
+ORD-10123,2024-03-18,Europe,France,Electronics,Laptop Pro,Consumer,Online,2,1222.73,0.0,2445.46,1728.0,717.46
+ORD-10124,2024-03-18,North America,Canada,Electronics,Wireless Earbuds,Small Business,Retail,1,153.23,0.1,137.91,82.5,55.41
+ORD-10125,2024-03-19,Asia Pacific,India,Office Supplies,Ink Cartridge,Consumer,Online,5,64.76,0.1,291.42,185.6,105.82
+ORD-10126,2024-03-20,Asia Pacific,Australia,Office Supplies,Desk Organizer,Small Business,Online,8,31.84,0.1,229.25,128.0,101.25
+ORD-10127,2024-03-20,Asia Pacific,India,Electronics,Wireless Earbuds,Consumer,Online,1,141.69,0.1,127.52,82.5,45.02
+ORD-10128,2024-03-21,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,1,150.38,0.15,127.82,82.5,45.32
+ORD-10129,2024-03-24,Europe,United Kingdom,Furniture,Ergo Chair,Consumer,Partner,4,334.32,0.0,1337.28,884.0,453.28
+ORD-10130,2024-03-24,North America,Canada,Furniture,Bookshelf,Small Business,Online,4,186.05,0.05,706.99,432.0,274.99
+ORD-10131,2024-03-24,Europe,United Kingdom,Office Supplies,Ink Cartridge,Corporate,Retail,1,63.08,0.15,53.62,37.12,16.5
+ORD-10132,2024-03-25,North America,United States,Software,Analytics Suite,Consumer,Online,2,921.33,0.05,1750.53,540.0,1210.53
+ORD-10133,2024-03-25,Asia Pacific,Australia,Furniture,Ergo Chair,Consumer,Retail,2,318.58,0.05,605.3,442.0,163.3
+ORD-10134,2024-03-25,North America,Canada,Electronics,Laptop Pro,Small Business,Online,4,1128.77,0.05,4289.33,3456.0,833.33
+ORD-10135,2024-03-26,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Online,3,147.53,0.0,442.59,247.5,195.09
+ORD-10136,2024-03-27,Asia Pacific,India,Office Supplies,Notebook Pack,Consumer,Retail,2,17.91,0.0,35.82,16.2,19.62
+ORD-10137,2024-03-27,North America,Canada,Electronics,Wireless Earbuds,Consumer,Retail,1,145.11,0.0,145.11,82.5,62.61
+ORD-10138,2024-03-27,Europe,Germany,Electronics,Wireless Earbuds,Corporate,Partner,2,152.44,0.05,289.64,165.0,124.64
+ORD-10139,2024-03-27,Europe,United Kingdom,Electronics,Smart Watch,Corporate,Online,4,274.32,0.05,1042.42,644.8,397.62
+ORD-10140,2024-03-28,Asia Pacific,India,Electronics,4K Monitor,Corporate,Partner,3,418.52,0.0,1255.56,882.0,373.56
+ORD-10141,2024-03-28,Europe,Germany,Office Supplies,Ink Cartridge,Small Business,Online,5,63.92,0.0,319.6,185.6,134.0
+ORD-10142,2024-03-28,North America,United States,Office Supplies,Notebook Pack,Small Business,Online,3,18.04,0.1,48.71,24.3,24.41
+ORD-10143,2024-03-28,Europe,France,Electronics,Smart Watch,Consumer,Online,2,270.01,0.1,486.02,322.4,163.62
+ORD-10144,2024-03-28,Asia Pacific,Japan,Electronics,Wireless Earbuds,Consumer,Retail,4,150.16,0.0,600.64,330.0,270.64
+ORD-10145,2024-03-29,Latin America,Mexico,Software,Analytics Suite,Consumer,Online,4,915.07,0.1,3294.25,1080.0,2214.25
+ORD-10146,2024-03-30,Europe,Germany,Electronics,Laptop Pro,Consumer,Retail,2,1208.08,0.05,2295.35,1728.0,567.35
+ORD-10147,2024-03-30,Europe,Germany,Software,Security Plan,Corporate,Online,1,294.69,0.05,279.96,96.0,183.96
+ORD-10148,2024-03-30,Asia Pacific,India,Electronics,Laptop Pro,Consumer,Retail,4,1208.35,0.1,4350.06,3456.0,894.06
+ORD-10149,2024-03-31,North America,United States,Electronics,Laptop Pro,Consumer,Online,1,1200.88,0.1,1080.79,864.0,216.79
+ORD-10150,2024-04-01,Europe,United Kingdom,Electronics,4K Monitor,Consumer,Retail,4,418.7,0.1,1507.32,1176.0,331.32
+ORD-10151,2024-04-02,North America,United States,Furniture,Ergo Chair,Small Business,Partner,4,336.14,0.2,1075.65,884.0,191.65
+ORD-10152,2024-04-03,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Retail,4,63.48,0.15,215.83,148.48,67.35
+ORD-10153,2024-04-03,North America,Canada,Furniture,Ergo Chair,Small Business,Partner,4,326.53,0.15,1110.2,884.0,226.2
+ORD-10154,2024-04-03,Asia Pacific,India,Office Supplies,Ink Cartridge,Consumer,Partner,4,67.43,0.1,242.75,148.48,94.27
+ORD-10155,2024-04-03,North America,United States,Office Supplies,Desk Organizer,Consumer,Online,1,30.99,0.15,26.34,16.0,10.34
+ORD-10156,2024-04-04,Europe,United Kingdom,Electronics,Laptop Pro,Small Business,Retail,3,1220.17,0.1,3294.46,2592.0,702.46
+ORD-10157,2024-04-04,Europe,Germany,Electronics,4K Monitor,Consumer,Partner,1,414.66,0.2,331.73,294.0,37.73
+ORD-10158,2024-04-04,Asia Pacific,India,Electronics,4K Monitor,Corporate,Online,1,401.29,0.05,381.23,294.0,87.23
+ORD-10159,2024-04-05,Europe,France,Furniture,Standing Desk,Small Business,Online,4,583.78,0.1,2101.61,1661.6,440.01
+ORD-10160,2024-04-06,Asia Pacific,Japan,Furniture,Standing Desk,Consumer,Online,1,625.83,0.0,625.83,415.4,210.43
+ORD-10161,2024-04-06,Europe,Germany,Office Supplies,Desk Organizer,Consumer,Retail,2,30.57,0.0,61.14,32.0,29.14
+ORD-10162,2024-04-06,Europe,Germany,Software,Analytics Suite,Small Business,Retail,2,853.32,0.15,1450.64,540.0,910.64
+ORD-10163,2024-04-07,Europe,Germany,Electronics,Wireless Earbuds,Consumer,Retail,4,152.43,0.1,548.75,330.0,218.75
+ORD-10164,2024-04-08,Asia Pacific,India,Electronics,Laptop Pro,Small Business,Retail,2,1204.65,0.05,2288.84,1728.0,560.84
+ORD-10165,2024-04-09,North America,United States,Office Supplies,Desk Organizer,Consumer,Online,3,31.37,0.1,84.7,48.0,36.7
+ORD-10166,2024-04-10,Latin America,Brazil,Furniture,Standing Desk,Corporate,Online,3,616.6,0.0,1849.8,1246.2,603.6
+ORD-10167,2024-04-11,North America,Canada,Electronics,Wireless Earbuds,Corporate,Online,5,153.83,0.0,769.15,412.5,356.65
+ORD-10168,2024-04-12,Asia Pacific,India,Electronics,Wireless Earbuds,Small Business,Online,4,153.27,0.0,613.08,330.0,283.08
+ORD-10169,2024-04-12,Europe,Germany,Software,Security Plan,Consumer,Partner,2,303.07,0.1,545.53,192.0,353.53
+ORD-10170,2024-04-12,Asia Pacific,Japan,Electronics,Laptop Pro,Corporate,Online,3,1186.44,0.0,3559.32,2592.0,967.32
+ORD-10171,2024-04-12,Europe,Germany,Software,Analytics Suite,Corporate,Online,2,961.23,0.1,1730.21,540.0,1190.21
+ORD-10172,2024-04-12,North America,United States,Furniture,Standing Desk,Consumer,Retail,1,640.01,0.0,640.01,415.4,224.61
+ORD-10173,2024-04-12,Latin America,Brazil,Electronics,Laptop Pro,Consumer,Online,2,1224.5,0.1,2204.1,1728.0,476.1
+ORD-10174,2024-04-12,Europe,United Kingdom,Furniture,Standing Desk,Corporate,Online,3,621.19,0.0,1863.57,1246.2,617.37
+ORD-10175,2024-04-13,North America,United States,Furniture,Standing Desk,Consumer,Partner,4,602.0,0.0,2408.0,1661.6,746.4
+ORD-10176,2024-04-13,North America,United States,Furniture,Bookshelf,Corporate,Online,4,184.97,0.0,739.88,432.0,307.88
+ORD-10177,2024-04-13,Asia Pacific,India,Software,Analytics Suite,Consumer,Retail,1,894.46,0.0,894.46,270.0,624.46
+ORD-10178,2024-04-14,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Online,2,147.49,0.1,265.48,165.0,100.48
+ORD-10179,2024-04-15,Asia Pacific,Japan,Electronics,Wireless Earbuds,Consumer,Retail,3,153.42,0.1,414.23,247.5,166.73
+ORD-10180,2024-04-15,Latin America,Brazil,Software,Analytics Suite,Corporate,Online,2,933.43,0.1,1680.17,540.0,1140.17
+ORD-10181,2024-04-15,Asia Pacific,India,Electronics,Laptop Pro,Small Business,Retail,3,1237.09,0.2,2969.02,2592.0,377.02
+ORD-10182,2024-04-15,North America,United States,Office Supplies,Desk Organizer,Consumer,Online,2,31.47,0.05,59.79,32.0,27.79
+ORD-10183,2024-04-15,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Online,2,60.43,0.0,120.86,74.24,46.62
+ORD-10184,2024-04-16,Europe,France,Electronics,Wireless Earbuds,Corporate,Retail,1,142.59,0.1,128.33,82.5,45.83
+ORD-10185,2024-04-17,Europe,United Kingdom,Office Supplies,Ink Cartridge,Corporate,Online,3,62.33,0.05,177.64,111.36,66.28
+ORD-10186,2024-04-17,Latin America,Brazil,Electronics,4K Monitor,Consumer,Online,2,409.54,0.2,655.26,588.0,67.26
+ORD-10187,2024-04-18,Latin America,Brazil,Office Supplies,Desk Organizer,Consumer,Online,3,30.43,0.1,82.16,48.0,34.16
+ORD-10188,2024-04-18,North America,United States,Office Supplies,Notebook Pack,Consumer,Online,4,18.59,0.0,74.36,32.4,41.96
+ORD-10189,2024-04-19,North America,United States,Furniture,Ergo Chair,Corporate,Online,4,330.47,0.15,1123.6,884.0,239.6
+ORD-10190,2024-04-20,Asia Pacific,Japan,Office Supplies,Desk Organizer,Consumer,Online,2,32.16,0.0,64.32,32.0,32.32
+ORD-10191,2024-04-20,North America,United States,Electronics,Laptop Pro,Consumer,Partner,3,1211.9,0.0,3635.7,2592.0,1043.7
+ORD-10192,2024-04-21,North America,Canada,Electronics,Smart Watch,Corporate,Partner,3,260.33,0.1,702.89,483.6,219.29
+ORD-10193,2024-04-21,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,3,17.93,0.0,53.79,24.3,29.49
+ORD-10194,2024-04-22,North America,Canada,Electronics,4K Monitor,Consumer,Retail,3,414.79,0.05,1182.15,882.0,300.15
+ORD-10195,2024-04-22,North America,United States,Electronics,4K Monitor,Small Business,Online,3,418.18,0.05,1191.81,882.0,309.81
+ORD-10196,2024-04-22,Asia Pacific,India,Electronics,Laptop Pro,Consumer,Partner,3,1225.12,0.1,3307.82,2592.0,715.82
+ORD-10197,2024-04-22,Europe,France,Electronics,Wireless Earbuds,Corporate,Online,5,154.88,0.1,696.96,412.5,284.46
+ORD-10198,2024-04-23,Europe,United Kingdom,Electronics,Laptop Pro,Small Business,Retail,2,1200.23,0.2,1920.37,1728.0,192.37
+ORD-10199,2024-04-23,Asia Pacific,Japan,Electronics,4K Monitor,Consumer,Retail,4,442.29,0.0,1769.16,1176.0,593.16
+ORD-10200,2024-04-24,North America,Canada,Office Supplies,Notebook Pack,Consumer,Online,3,18.78,0.0,56.34,24.3,32.04
+ORD-10201,2024-04-25,North America,United States,Electronics,Laptop Pro,Corporate,Online,3,1238.96,0.15,3159.35,2592.0,567.35
+ORD-10202,2024-04-25,North America,Canada,Electronics,Laptop Pro,Consumer,Retail,1,1301.73,0.0,1301.73,864.0,437.73
+ORD-10203,2024-04-27,Latin America,Mexico,Furniture,Standing Desk,Consumer,Retail,2,610.86,0.0,1221.72,830.8,390.92
+ORD-10204,2024-04-27,Asia Pacific,India,Electronics,Laptop Pro,Corporate,Retail,2,1230.38,0.1,2214.68,1728.0,486.68
+ORD-10205,2024-04-27,Europe,United Kingdom,Software,Analytics Suite,Consumer,Retail,6,913.32,0.1,4931.93,1620.0,3311.93
+ORD-10206,2024-04-29,North America,United States,Electronics,4K Monitor,Corporate,Partner,1,413.2,0.05,392.54,294.0,98.54
+ORD-10207,2024-04-30,Asia Pacific,Australia,Software,Security Plan,Corporate,Partner,3,305.35,0.05,870.25,288.0,582.25
+ORD-10208,2024-04-30,Europe,France,Furniture,Ergo Chair,Corporate,Online,3,365.89,0.2,878.14,663.0,215.14
+ORD-10209,2024-04-30,Europe,France,Electronics,Wireless Earbuds,Small Business,Online,5,153.31,0.0,766.55,412.5,354.05
+ORD-10210,2024-04-30,Latin America,Mexico,Office Supplies,Desk Organizer,Consumer,Retail,3,31.0,0.0,93.0,48.0,45.0
+ORD-10211,2024-05-01,North America,United States,Software,Security Plan,Small Business,Partner,4,300.02,0.2,960.06,384.0,576.06
+ORD-10212,2024-05-01,North America,Canada,Software,Security Plan,Consumer,Retail,4,304.43,0.0,1217.72,384.0,833.72
+ORD-10213,2024-05-01,North America,United States,Furniture,Ergo Chair,Consumer,Online,2,339.83,0.2,543.73,442.0,101.73
+ORD-10214,2024-05-01,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Partner,2,62.35,0.2,99.76,74.24,25.52
+ORD-10215,2024-05-02,Europe,United Kingdom,Software,Analytics Suite,Corporate,Retail,4,905.41,0.0,3621.64,1080.0,2541.64
+ORD-10216,2024-05-03,Europe,Germany,Software,Security Plan,Consumer,Online,5,297.25,0.0,1486.25,480.0,1006.25
+ORD-10217,2024-05-04,Asia Pacific,Australia,Electronics,4K Monitor,Consumer,Retail,2,408.55,0.15,694.53,588.0,106.53
+ORD-10218,2024-05-04,North America,Canada,Electronics,Wireless Earbuds,Consumer,Retail,2,152.41,0.1,274.34,165.0,109.34
+ORD-10219,2024-05-05,Europe,United Kingdom,Office Supplies,Ink Cartridge,Consumer,Retail,3,65.45,0.1,176.72,111.36,65.36
+ORD-10220,2024-05-06,Latin America,Mexico,Office Supplies,Desk Organizer,Corporate,Online,5,31.57,0.05,149.96,80.0,69.96
+ORD-10221,2024-05-06,Latin America,Brazil,Office Supplies,Notebook Pack,Small Business,Online,2,18.94,0.0,37.88,16.2,21.68
+ORD-10222,2024-05-07,North America,Canada,Office Supplies,Notebook Pack,Consumer,Partner,3,18.7,0.1,50.49,24.3,26.19
+ORD-10223,2024-05-07,North America,United States,Electronics,Wireless Earbuds,Consumer,Partner,4,152.46,0.05,579.35,330.0,249.35
+ORD-10224,2024-05-07,North America,Canada,Electronics,4K Monitor,Small Business,Partner,3,434.95,0.0,1304.85,882.0,422.85
+ORD-10225,2024-05-08,Europe,United Kingdom,Electronics,Smart Watch,Corporate,Online,4,264.59,0.2,846.69,644.8,201.89
+ORD-10226,2024-05-09,Europe,Germany,Electronics,4K Monitor,Consumer,Retail,3,421.9,0.0,1265.7,882.0,383.7
+ORD-10227,2024-05-09,Latin America,Brazil,Electronics,Smart Watch,Corporate,Retail,3,258.59,0.0,775.77,483.6,292.17
+ORD-10228,2024-05-09,North America,Canada,Office Supplies,Ink Cartridge,Small Business,Online,3,63.79,0.05,181.8,111.36,70.44
+ORD-10229,2024-05-10,Europe,Germany,Office Supplies,Ink Cartridge,Consumer,Online,3,64.73,0.1,174.77,111.36,63.41
+ORD-10230,2024-05-11,Europe,France,Electronics,Wireless Earbuds,Consumer,Online,3,150.9,0.1,407.43,247.5,159.93
+ORD-10231,2024-05-11,Asia Pacific,Australia,Electronics,4K Monitor,Consumer,Online,3,400.56,0.05,1141.6,882.0,259.6
+ORD-10232,2024-05-12,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,2,145.98,0.05,277.36,165.0,112.36
+ORD-10233,2024-05-12,North America,United States,Furniture,Bookshelf,Consumer,Partner,3,174.06,0.1,469.96,324.0,145.96
+ORD-10234,2024-05-12,Europe,United Kingdom,Furniture,Bookshelf,Consumer,Partner,2,177.68,0.0,355.36,216.0,139.36
+ORD-10235,2024-05-13,Latin America,Mexico,Electronics,Laptop Pro,Consumer,Retail,3,1265.73,0.15,3227.61,2592.0,635.61
+ORD-10236,2024-05-13,North America,Canada,Furniture,Standing Desk,Small Business,Online,2,611.56,0.15,1039.65,830.8,208.85
+ORD-10237,2024-05-13,North America,Canada,Electronics,Laptop Pro,Corporate,Retail,3,1212.41,0.05,3455.37,2592.0,863.37
+ORD-10238,2024-05-17,North America,Canada,Furniture,Ergo Chair,Small Business,Online,1,342.03,0.1,307.83,221.0,86.83
+ORD-10239,2024-05-18,North America,United States,Office Supplies,Notebook Pack,Small Business,Online,6,17.48,0.0,104.88,48.6,56.28
+ORD-10240,2024-05-19,North America,Canada,Electronics,Laptop Pro,Consumer,Online,3,1226.3,0.0,3678.9,2592.0,1086.9
+ORD-10241,2024-05-20,North America,Canada,Office Supplies,Ink Cartridge,Corporate,Online,5,63.65,0.2,254.6,185.6,69.0
+ORD-10242,2024-05-20,Asia Pacific,Japan,Electronics,4K Monitor,Small Business,Online,2,420.21,0.15,714.36,588.0,126.36
+ORD-10243,2024-05-20,North America,United States,Electronics,Wireless Earbuds,Corporate,Online,5,152.7,0.0,763.5,412.5,351.0
+ORD-10244,2024-05-21,North America,United States,Software,Security Plan,Corporate,Retail,4,303.33,0.1,1091.99,384.0,707.99
+ORD-10245,2024-05-22,Latin America,Mexico,Office Supplies,Ink Cartridge,Small Business,Online,3,65.5,0.15,167.03,111.36,55.67
+ORD-10246,2024-05-22,Asia Pacific,Japan,Office Supplies,Notebook Pack,Consumer,Online,5,18.53,0.1,83.39,40.5,42.89
+ORD-10247,2024-05-23,North America,United States,Office Supplies,Notebook Pack,Corporate,Partner,3,18.17,0.0,54.51,24.3,30.21
+ORD-10248,2024-05-23,Latin America,Mexico,Office Supplies,Notebook Pack,Consumer,Partner,3,17.82,0.05,50.79,24.3,26.49
+ORD-10249,2024-05-24,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Online,5,17.38,0.0,86.9,40.5,46.4
+ORD-10250,2024-05-25,North America,Canada,Furniture,Standing Desk,Small Business,Retail,2,594.21,0.05,1129.0,830.8,298.2
+ORD-10251,2024-05-25,Europe,Germany,Electronics,4K Monitor,Consumer,Online,4,406.76,0.0,1627.04,1176.0,451.04
+ORD-10252,2024-05-26,North America,United States,Furniture,Standing Desk,Consumer,Online,4,603.77,0.0,2415.08,1661.6,753.48
+ORD-10253,2024-05-27,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Online,3,158.33,0.05,451.24,247.5,203.74
+ORD-10254,2024-05-27,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,1,64.89,0.1,58.4,37.12,21.28
+ORD-10255,2024-05-27,Europe,United Kingdom,Furniture,Bookshelf,Corporate,Online,1,172.87,0.0,172.87,108.0,64.87
+ORD-10256,2024-05-27,North America,United States,Office Supplies,Notebook Pack,Consumer,Online,2,18.36,0.05,34.88,16.2,18.68
+ORD-10257,2024-05-27,North America,Canada,Electronics,Smart Watch,Corporate,Online,2,280.37,0.0,560.74,322.4,238.34
+ORD-10258,2024-05-27,North America,Canada,Furniture,Bookshelf,Consumer,Online,4,179.56,0.0,718.24,432.0,286.24
+ORD-10259,2024-06-01,North America,United States,Office Supplies,Desk Organizer,Corporate,Online,3,30.75,0.0,92.25,48.0,44.25
+ORD-10260,2024-06-01,North America,United States,Electronics,Smart Watch,Consumer,Online,2,248.66,0.1,447.59,322.4,125.19
+ORD-10261,2024-06-05,Europe,United Kingdom,Furniture,Bookshelf,Consumer,Online,1,175.86,0.05,167.07,108.0,59.07
+ORD-10262,2024-06-07,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,3,61.17,0.0,183.51,111.36,72.15
+ORD-10263,2024-06-08,North America,United States,Software,Security Plan,Corporate,Online,2,309.55,0.05,588.14,192.0,396.14
+ORD-10264,2024-06-12,North America,United States,Electronics,Wireless Earbuds,Small Business,Online,3,144.01,0.0,432.03,247.5,184.53
+ORD-10265,2024-06-13,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Retail,5,30.43,0.1,136.94,80.0,56.94
+ORD-10266,2024-06-14,North America,Canada,Software,Security Plan,Corporate,Partner,1,304.2,0.15,258.57,96.0,162.57
+ORD-10267,2024-06-14,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Retail,2,33.01,0.0,66.02,32.0,34.02
+ORD-10268,2024-06-15,North America,Canada,Software,Analytics Suite,Small Business,Retail,3,908.3,0.0,2724.9,810.0,1914.9
+ORD-10269,2024-06-16,Europe,United Kingdom,Electronics,Laptop Pro,Corporate,Retail,3,1163.9,0.0,3491.7,2592.0,899.7
+ORD-10270,2024-06-17,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Small Business,Online,3,61.97,0.2,148.73,111.36,37.37
+ORD-10271,2024-06-18,Europe,France,Electronics,Wireless Earbuds,Consumer,Online,2,145.51,0.05,276.47,165.0,111.47
+ORD-10272,2024-06-18,Latin America,Brazil,Office Supplies,Notebook Pack,Small Business,Partner,2,17.94,0.0,35.88,16.2,19.68
+ORD-10273,2024-06-18,Europe,Germany,Furniture,Ergo Chair,Consumer,Retail,2,329.19,0.1,592.54,442.0,150.54
+ORD-10274,2024-06-19,North America,Canada,Electronics,4K Monitor,Consumer,Partner,2,410.38,0.1,738.68,588.0,150.68
+ORD-10275,2024-06-20,Asia Pacific,Japan,Office Supplies,Desk Organizer,Consumer,Online,7,30.89,0.1,194.61,112.0,82.61
+ORD-10276,2024-06-21,North America,United States,Software,Security Plan,Small Business,Retail,2,299.82,0.1,539.68,192.0,347.68
+ORD-10277,2024-06-21,Europe,Germany,Furniture,Bookshelf,Corporate,Partner,2,176.58,0.0,353.16,216.0,137.16
+ORD-10278,2024-06-21,North America,Canada,Office Supplies,Desk Organizer,Consumer,Partner,1,32.45,0.1,29.21,16.0,13.21
+ORD-10279,2024-06-21,Europe,United Kingdom,Electronics,Smart Watch,Consumer,Online,4,259.23,0.05,985.07,644.8,340.27
+ORD-10280,2024-06-23,Europe,France,Software,Security Plan,Consumer,Retail,2,323.43,0.15,549.83,192.0,357.83
+ORD-10281,2024-06-23,North America,Canada,Electronics,Smart Watch,Corporate,Partner,3,240.33,0.0,720.99,483.6,237.39
+ORD-10282,2024-06-23,North America,Canada,Software,Analytics Suite,Consumer,Retail,2,893.61,0.1,1608.5,540.0,1068.5
+ORD-10283,2024-06-23,Latin America,Brazil,Software,Analytics Suite,Corporate,Retail,2,953.92,0.05,1812.45,540.0,1272.45
+ORD-10284,2024-06-24,Europe,United Kingdom,Electronics,Laptop Pro,Consumer,Online,4,1282.42,0.0,5129.68,3456.0,1673.68
+ORD-10285,2024-06-24,Europe,United Kingdom,Office Supplies,Desk Organizer,Small Business,Online,2,31.01,0.05,58.92,32.0,26.92
+ORD-10286,2024-06-24,North America,United States,Office Supplies,Notebook Pack,Corporate,Online,2,19.12,0.05,36.33,16.2,20.13
+ORD-10287,2024-06-26,North America,United States,Office Supplies,Notebook Pack,Corporate,Retail,5,18.41,0.15,78.24,40.5,37.74
+ORD-10288,2024-06-27,Europe,France,Electronics,Wireless Earbuds,Corporate,Partner,3,145.27,0.2,348.65,247.5,101.15
+ORD-10289,2024-06-27,Latin America,Brazil,Electronics,Wireless Earbuds,Consumer,Partner,5,144.92,0.05,688.37,412.5,275.87
+ORD-10290,2024-06-27,North America,United States,Office Supplies,Notebook Pack,Corporate,Online,4,17.44,0.15,59.3,32.4,26.9
+ORD-10291,2024-06-28,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Online,1,63.72,0.05,60.53,37.12,23.41
+ORD-10292,2024-06-28,Asia Pacific,Australia,Office Supplies,Notebook Pack,Consumer,Online,2,18.93,0.1,34.07,16.2,17.87
+ORD-10293,2024-06-28,North America,United States,Furniture,Bookshelf,Consumer,Retail,2,172.73,0.15,293.64,216.0,77.64
+ORD-10294,2024-06-28,North America,United States,Furniture,Standing Desk,Consumer,Retail,3,611.4,0.1,1650.78,1246.2,404.58
+ORD-10295,2024-06-29,Asia Pacific,India,Electronics,Laptop Pro,Small Business,Online,3,1167.81,0.15,2977.92,2592.0,385.92
+ORD-10296,2024-06-30,Asia Pacific,India,Electronics,Smart Watch,Corporate,Retail,2,274.59,0.0,549.18,322.4,226.78
+ORD-10297,2024-07-01,North America,Canada,Furniture,Bookshelf,Consumer,Retail,7,180.73,0.05,1201.85,756.0,445.85
+ORD-10298,2024-07-01,Asia Pacific,Japan,Furniture,Bookshelf,Small Business,Online,1,179.23,0.0,179.23,108.0,71.23
+ORD-10299,2024-07-01,North America,United States,Electronics,Smart Watch,Consumer,Partner,2,254.53,0.0,509.06,322.4,186.66
+ORD-10300,2024-07-03,Europe,France,Electronics,4K Monitor,Consumer,Retail,2,406.97,0.0,813.94,588.0,225.94
+ORD-10301,2024-07-04,North America,United States,Office Supplies,Desk Organizer,Corporate,Retail,1,32.62,0.05,30.99,16.0,14.99
+ORD-10302,2024-07-05,North America,United States,Electronics,Smart Watch,Corporate,Retail,3,251.93,0.05,718.0,483.6,234.4
+ORD-10303,2024-07-06,Latin America,Brazil,Electronics,Laptop Pro,Consumer,Retail,2,1197.78,0.1,2156.0,1728.0,428.0
+ORD-10304,2024-07-08,North America,Canada,Software,Analytics Suite,Consumer,Retail,4,902.4,0.05,3429.12,1080.0,2349.12
+ORD-10305,2024-07-09,Asia Pacific,India,Electronics,Smart Watch,Corporate,Retail,2,262.09,0.2,419.34,322.4,96.94
+ORD-10306,2024-07-10,Europe,France,Electronics,Smart Watch,Consumer,Online,1,259.59,0.0,259.59,161.2,98.39
+ORD-10307,2024-07-11,Asia Pacific,India,Software,Analytics Suite,Corporate,Retail,1,917.94,0.0,917.94,270.0,647.94
+ORD-10308,2024-07-13,Asia Pacific,Japan,Electronics,Laptop Pro,Corporate,Online,2,1139.95,0.05,2165.91,1728.0,437.91
+ORD-10309,2024-07-13,North America,United States,Electronics,Laptop Pro,Consumer,Partner,3,1208.51,0.05,3444.25,2592.0,852.25
+ORD-10310,2024-07-13,Asia Pacific,Australia,Electronics,Wireless Earbuds,Small Business,Retail,2,155.47,0.0,310.94,165.0,145.94
+ORD-10311,2024-07-15,Asia Pacific,Japan,Office Supplies,Ink Cartridge,Consumer,Online,2,63.13,0.0,126.26,74.24,52.02
+ORD-10312,2024-07-15,Latin America,Mexico,Furniture,Ergo Chair,Consumer,Partner,1,339.34,0.05,322.37,221.0,101.37
+ORD-10313,2024-07-15,Europe,United Kingdom,Office Supplies,Ink Cartridge,Corporate,Retail,4,64.56,0.1,232.42,148.48,83.94
+ORD-10314,2024-07-16,Europe,Germany,Electronics,4K Monitor,Consumer,Retail,4,427.57,0.1,1539.25,1176.0,363.25
+ORD-10315,2024-07-16,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Partner,2,64.67,0.05,122.87,74.24,48.63
+ORD-10316,2024-07-16,North America,Canada,Office Supplies,Notebook Pack,Consumer,Online,3,17.9,0.15,45.64,24.3,21.34
+ORD-10317,2024-07-17,Europe,United Kingdom,Office Supplies,Ink Cartridge,Small Business,Online,2,65.6,0.0,131.2,74.24,56.96
+ORD-10318,2024-07-19,Europe,Germany,Electronics,Smart Watch,Corporate,Retail,3,261.33,0.05,744.79,483.6,261.19
+ORD-10319,2024-07-20,Europe,United Kingdom,Software,Analytics Suite,Small Business,Partner,2,875.24,0.05,1662.96,540.0,1122.96
+ORD-10320,2024-07-20,North America,Canada,Office Supplies,Desk Organizer,Small Business,Partner,3,31.91,0.1,86.16,48.0,38.16
+ORD-10321,2024-07-21,Asia Pacific,Japan,Electronics,Smart Watch,Corporate,Online,4,252.18,0.2,806.98,644.8,162.18
+ORD-10322,2024-07-21,Europe,France,Electronics,Smart Watch,Consumer,Online,2,255.8,0.0,511.6,322.4,189.2
+ORD-10323,2024-07-21,North America,Canada,Furniture,Standing Desk,Corporate,Online,1,584.87,0.1,526.38,415.4,110.98
+ORD-10324,2024-07-21,North America,Canada,Office Supplies,Desk Organizer,Corporate,Partner,1,31.61,0.0,31.61,16.0,15.61
+ORD-10325,2024-07-22,Europe,Germany,Electronics,Wireless Earbuds,Consumer,Online,2,147.57,0.1,265.63,165.0,100.63
+ORD-10326,2024-07-23,North America,United States,Electronics,Smart Watch,Small Business,Partner,2,261.52,0.15,444.58,322.4,122.18
+ORD-10327,2024-07-23,Asia Pacific,Japan,Software,Analytics Suite,Small Business,Online,3,881.07,0.0,2643.21,810.0,1833.21
+ORD-10328,2024-07-24,North America,United States,Furniture,Standing Desk,Consumer,Online,3,594.69,0.2,1427.26,1246.2,181.06
+ORD-10329,2024-07-24,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,2,151.83,0.0,303.66,165.0,138.66
+ORD-10330,2024-07-25,North America,Canada,Electronics,Laptop Pro,Corporate,Retail,3,1202.61,0.1,3247.05,2592.0,655.05
+ORD-10331,2024-07-26,Asia Pacific,Australia,Electronics,4K Monitor,Consumer,Online,2,407.48,0.2,651.97,588.0,63.97
+ORD-10332,2024-07-26,Europe,France,Electronics,4K Monitor,Corporate,Partner,5,410.29,0.1,1846.31,1470.0,376.31
+ORD-10333,2024-07-26,North America,United States,Electronics,Laptop Pro,Small Business,Retail,2,1144.55,0.0,2289.1,1728.0,561.1
+ORD-10334,2024-07-28,Europe,France,Office Supplies,Notebook Pack,Small Business,Online,4,17.08,0.0,68.32,32.4,35.92
+ORD-10335,2024-07-29,Europe,United Kingdom,Furniture,Standing Desk,Small Business,Partner,2,633.94,0.0,1267.88,830.8,437.08
+ORD-10336,2024-07-29,Europe,France,Furniture,Ergo Chair,Consumer,Partner,1,335.74,0.0,335.74,221.0,114.74
+ORD-10337,2024-07-29,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Retail,1,65.74,0.0,65.74,37.12,28.62
+ORD-10338,2024-07-29,Europe,Germany,Office Supplies,Ink Cartridge,Corporate,Partner,5,63.49,0.1,285.7,185.6,100.1
+ORD-10339,2024-07-29,North America,Canada,Office Supplies,Ink Cartridge,Corporate,Online,5,66.33,0.15,281.9,185.6,96.3
+ORD-10340,2024-07-30,Europe,United Kingdom,Software,Security Plan,Corporate,Online,3,285.21,0.2,684.5,288.0,396.5
+ORD-10341,2024-07-31,Europe,France,Furniture,Ergo Chair,Consumer,Online,2,364.32,0.2,582.91,442.0,140.91
+ORD-10342,2024-08-01,Asia Pacific,Australia,Office Supplies,Desk Organizer,Consumer,Online,4,33.63,0.05,127.79,64.0,63.79
+ORD-10343,2024-08-02,Asia Pacific,Australia,Furniture,Ergo Chair,Consumer,Retail,3,342.62,0.2,822.29,663.0,159.29
+ORD-10344,2024-08-03,Europe,France,Furniture,Bookshelf,Consumer,Online,6,182.44,0.2,875.71,648.0,227.71
+ORD-10345,2024-08-03,Europe,France,Software,Security Plan,Consumer,Online,3,310.02,0.1,837.05,288.0,549.05
+ORD-10346,2024-08-04,Latin America,Brazil,Office Supplies,Notebook Pack,Consumer,Retail,2,17.8,0.05,33.82,16.2,17.62
+ORD-10347,2024-08-04,North America,United States,Software,Security Plan,Consumer,Online,2,300.91,0.15,511.55,192.0,319.55
+ORD-10348,2024-08-06,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Online,3,154.79,0.15,394.71,247.5,147.21
+ORD-10349,2024-08-06,Europe,United Kingdom,Electronics,Laptop Pro,Consumer,Online,4,1226.97,0.0,4907.88,3456.0,1451.88
+ORD-10350,2024-08-06,North America,United States,Furniture,Ergo Chair,Small Business,Online,2,339.47,0.0,678.94,442.0,236.94
+ORD-10351,2024-08-07,Asia Pacific,Australia,Furniture,Standing Desk,Consumer,Online,5,602.11,0.0,3010.55,2077.0,933.55
+ORD-10352,2024-08-07,Asia Pacific,Australia,Furniture,Ergo Chair,Consumer,Partner,2,347.53,0.0,695.06,442.0,253.06
+ORD-10353,2024-08-08,North America,United States,Electronics,Smart Watch,Corporate,Online,4,260.36,0.05,989.37,644.8,344.57
+ORD-10354,2024-08-08,North America,Canada,Software,Analytics Suite,Corporate,Retail,1,877.66,0.2,702.13,270.0,432.13
+ORD-10355,2024-08-08,North America,United States,Furniture,Bookshelf,Corporate,Online,1,172.5,0.0,172.5,108.0,64.5
+ORD-10356,2024-08-09,Asia Pacific,Australia,Electronics,Smart Watch,Small Business,Retail,2,256.85,0.0,513.7,322.4,191.3
+ORD-10357,2024-08-10,North America,United States,Furniture,Standing Desk,Corporate,Online,2,615.88,0.05,1170.17,830.8,339.37
+ORD-10358,2024-08-10,Asia Pacific,Japan,Electronics,Laptop Pro,Small Business,Retail,2,1188.8,0.0,2377.6,1728.0,649.6
+ORD-10359,2024-08-11,Europe,United Kingdom,Furniture,Ergo Chair,Small Business,Online,2,331.26,0.0,662.52,442.0,220.52
+ORD-10360,2024-08-11,Asia Pacific,India,Office Supplies,Ink Cartridge,Consumer,Online,5,63.51,0.05,301.67,185.6,116.07
+ORD-10361,2024-08-12,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Partner,4,146.46,0.05,556.55,330.0,226.55
+ORD-10362,2024-08-13,North America,Canada,Electronics,Smart Watch,Consumer,Retail,4,262.16,0.05,996.21,644.8,351.41
+ORD-10363,2024-08-14,North America,United States,Software,Security Plan,Small Business,Retail,4,295.84,0.0,1183.36,384.0,799.36
+ORD-10364,2024-08-14,North America,United States,Office Supplies,Desk Organizer,Corporate,Online,2,31.28,0.05,59.43,32.0,27.43
+ORD-10365,2024-08-14,North America,Canada,Software,Security Plan,Consumer,Retail,4,305.07,0.0,1220.28,384.0,836.28
+ORD-10366,2024-08-15,North America,Canada,Office Supplies,Notebook Pack,Consumer,Retail,2,16.95,0.0,33.9,16.2,17.7
+ORD-10367,2024-08-16,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,1,17.79,0.15,15.12,8.1,7.02
+ORD-10368,2024-08-16,Asia Pacific,Japan,Software,Analytics Suite,Corporate,Online,2,897.16,0.15,1525.17,540.0,985.17
+ORD-10369,2024-08-17,Asia Pacific,Japan,Furniture,Bookshelf,Corporate,Online,4,178.25,0.15,606.05,432.0,174.05
+ORD-10370,2024-08-17,Europe,France,Electronics,Smart Watch,Small Business,Partner,5,250.58,0.05,1190.26,806.0,384.26
+ORD-10371,2024-08-17,Europe,Germany,Furniture,Bookshelf,Small Business,Online,3,173.77,0.0,521.31,324.0,197.31
+ORD-10372,2024-08-17,Europe,Germany,Furniture,Standing Desk,Small Business,Online,2,618.56,0.05,1175.26,830.8,344.46
+ORD-10373,2024-08-18,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Online,3,30.9,0.0,92.7,48.0,44.7
+ORD-10374,2024-08-18,Europe,United Kingdom,Furniture,Ergo Chair,Corporate,Online,5,340.09,0.0,1700.45,1105.0,595.45
+ORD-10375,2024-08-18,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,2,156.22,0.1,281.2,165.0,116.2
+ORD-10376,2024-08-18,Asia Pacific,Japan,Electronics,Wireless Earbuds,Corporate,Online,1,148.81,0.0,148.81,82.5,66.31
+ORD-10377,2024-08-19,North America,Canada,Software,Analytics Suite,Small Business,Partner,2,937.99,0.1,1688.38,540.0,1148.38
+ORD-10378,2024-08-19,North America,Canada,Electronics,4K Monitor,Consumer,Online,3,391.81,0.0,1175.43,882.0,293.43
+ORD-10379,2024-08-19,North America,United States,Office Supplies,Notebook Pack,Consumer,Partner,1,18.83,0.1,16.95,8.1,8.85
+ORD-10380,2024-08-20,North America,United States,Furniture,Bookshelf,Consumer,Partner,2,185.47,0.0,370.94,216.0,154.94
+ORD-10381,2024-08-20,North America,United States,Office Supplies,Notebook Pack,Consumer,Online,2,18.38,0.0,36.76,16.2,20.56
+ORD-10382,2024-08-21,Europe,Germany,Electronics,Laptop Pro,Small Business,Online,1,1160.16,0.0,1160.16,864.0,296.16
+ORD-10383,2024-08-22,Europe,United Kingdom,Software,Security Plan,Corporate,Online,3,293.46,0.0,880.38,288.0,592.38
+ORD-10384,2024-08-22,Asia Pacific,India,Office Supplies,Desk Organizer,Consumer,Online,3,33.52,0.0,100.56,48.0,52.56
+ORD-10385,2024-08-22,North America,Canada,Electronics,Laptop Pro,Consumer,Retail,4,1222.48,0.05,4645.42,3456.0,1189.42
+ORD-10386,2024-08-23,North America,United States,Electronics,Laptop Pro,Consumer,Retail,5,1197.54,0.05,5688.31,4320.0,1368.31
+ORD-10387,2024-08-25,Latin America,Brazil,Office Supplies,Desk Organizer,Consumer,Online,4,31.24,0.0,124.96,64.0,60.96
+ORD-10388,2024-08-27,North America,United States,Electronics,Smart Watch,Consumer,Retail,1,268.66,0.0,268.66,161.2,107.46
+ORD-10389,2024-08-27,North America,United States,Electronics,Wireless Earbuds,Small Business,Online,4,149.39,0.05,567.68,330.0,237.68
+ORD-10390,2024-08-27,Asia Pacific,India,Furniture,Standing Desk,Consumer,Retail,3,646.85,0.05,1843.52,1246.2,597.32
+ORD-10391,2024-08-28,North America,United States,Office Supplies,Notebook Pack,Corporate,Retail,3,18.11,0.15,46.18,24.3,21.88
+ORD-10392,2024-08-29,Europe,United Kingdom,Office Supplies,Ink Cartridge,Small Business,Retail,4,62.83,0.0,251.32,148.48,102.84
+ORD-10393,2024-08-29,Europe,Germany,Furniture,Standing Desk,Small Business,Online,3,637.04,0.1,1720.01,1246.2,473.81
+ORD-10394,2024-08-30,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Retail,3,16.85,0.2,40.44,24.3,16.14
+ORD-10395,2024-08-31,North America,Canada,Office Supplies,Desk Organizer,Consumer,Online,2,32.31,0.0,64.62,32.0,32.62
+ORD-10396,2024-08-31,Asia Pacific,Australia,Electronics,Wireless Earbuds,Corporate,Online,1,140.92,0.05,133.87,82.5,51.37
+ORD-10397,2024-08-31,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Online,5,66.84,0.0,334.2,185.6,148.6
+ORD-10398,2024-08-31,North America,Canada,Office Supplies,Desk Organizer,Consumer,Retail,4,31.94,0.0,127.76,64.0,63.76
+ORD-10399,2024-09-01,Asia Pacific,India,Electronics,Smart Watch,Corporate,Online,4,250.78,0.05,952.96,644.8,308.16
+ORD-10400,2024-09-01,North America,Canada,Office Supplies,Notebook Pack,Consumer,Online,2,18.66,0.05,35.45,16.2,19.25
+ORD-10401,2024-09-03,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Partner,3,63.24,0.0,189.72,111.36,78.36
+ORD-10402,2024-09-04,North America,United States,Office Supplies,Desk Organizer,Small Business,Online,2,32.61,0.05,61.96,32.0,29.96
+ORD-10403,2024-09-04,Europe,France,Software,Analytics Suite,Consumer,Retail,2,921.39,0.05,1750.64,540.0,1210.64
+ORD-10404,2024-09-04,North America,Canada,Electronics,4K Monitor,Small Business,Online,4,413.0,0.0,1652.0,1176.0,476.0
+ORD-10405,2024-09-05,Europe,Germany,Electronics,4K Monitor,Corporate,Retail,2,421.22,0.0,842.44,588.0,254.44
+ORD-10406,2024-09-07,Europe,France,Electronics,Laptop Pro,Corporate,Retail,3,1149.6,0.0,3448.8,2592.0,856.8
+ORD-10407,2024-09-07,Asia Pacific,Japan,Electronics,4K Monitor,Small Business,Online,6,417.31,0.2,2003.09,1764.0,239.09
+ORD-10408,2024-09-10,Asia Pacific,Japan,Office Supplies,Desk Organizer,Consumer,Online,4,31.39,0.15,106.73,64.0,42.73
+ORD-10409,2024-09-10,North America,United States,Electronics,Laptop Pro,Consumer,Online,2,1225.35,0.1,2205.63,1728.0,477.63
+ORD-10410,2024-09-13,Europe,Germany,Office Supplies,Notebook Pack,Small Business,Retail,2,17.62,0.0,35.24,16.2,19.04
+ORD-10411,2024-09-15,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Partner,1,18.78,0.0,18.78,8.1,10.68
+ORD-10412,2024-09-18,Europe,United Kingdom,Software,Security Plan,Corporate,Partner,4,294.18,0.05,1117.88,384.0,733.88
+ORD-10413,2024-09-20,North America,United States,Electronics,Wireless Earbuds,Corporate,Partner,2,150.52,0.0,301.04,165.0,136.04
+ORD-10414,2024-09-20,Europe,France,Electronics,Wireless Earbuds,Corporate,Online,3,152.43,0.15,388.7,247.5,141.2
+ORD-10415,2024-09-21,Europe,United Kingdom,Electronics,Smart Watch,Consumer,Partner,2,261.79,0.0,523.58,322.4,201.18
+ORD-10416,2024-09-22,Europe,France,Software,Analytics Suite,Consumer,Retail,2,879.46,0.2,1407.14,540.0,867.14
+ORD-10417,2024-09-22,Europe,Germany,Furniture,Ergo Chair,Small Business,Online,5,355.17,0.0,1775.85,1105.0,670.85
+ORD-10418,2024-09-22,Latin America,Mexico,Furniture,Standing Desk,Corporate,Online,5,619.1,0.1,2785.95,2077.0,708.95
+ORD-10419,2024-09-23,Europe,United Kingdom,Software,Analytics Suite,Consumer,Online,1,919.45,0.2,735.56,270.0,465.56
+ORD-10420,2024-09-24,Asia Pacific,Australia,Furniture,Ergo Chair,Small Business,Partner,3,348.56,0.05,993.4,663.0,330.4
+ORD-10421,2024-09-24,North America,United States,Electronics,Smart Watch,Consumer,Online,2,254.93,0.0,509.86,322.4,187.46
+ORD-10422,2024-09-24,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Online,4,150.0,0.0,600.0,330.0,270.0
+ORD-10423,2024-09-24,North America,United States,Electronics,Smart Watch,Consumer,Online,3,251.42,0.05,716.55,483.6,232.95
+ORD-10424,2024-09-25,Europe,France,Electronics,Wireless Earbuds,Corporate,Online,2,149.83,0.2,239.73,165.0,74.73
+ORD-10425,2024-09-25,Asia Pacific,Japan,Software,Security Plan,Consumer,Online,2,307.37,0.0,614.74,192.0,422.74
+ORD-10426,2024-09-27,Asia Pacific,India,Office Supplies,Desk Organizer,Consumer,Partner,2,31.61,0.15,53.74,32.0,21.74
+ORD-10427,2024-09-27,Europe,Germany,Furniture,Bookshelf,Consumer,Online,4,184.18,0.0,736.72,432.0,304.72
+ORD-10428,2024-09-27,North America,United States,Electronics,Laptop Pro,Consumer,Online,2,1206.07,0.05,2291.53,1728.0,563.53
+ORD-10429,2024-09-27,Europe,United Kingdom,Furniture,Standing Desk,Consumer,Online,3,626.22,0.0,1878.66,1246.2,632.46
+ORD-10430,2024-09-27,Europe,United Kingdom,Software,Analytics Suite,Corporate,Partner,2,913.8,0.05,1736.22,540.0,1196.22
+ORD-10431,2024-09-28,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Partner,4,18.03,0.0,72.12,32.4,39.72
+ORD-10432,2024-09-29,North America,Canada,Office Supplies,Desk Organizer,Small Business,Retail,3,32.28,0.05,92.0,48.0,44.0
+ORD-10433,2024-09-29,Asia Pacific,Australia,Software,Security Plan,Corporate,Online,2,307.69,0.1,553.84,192.0,361.84
+ORD-10434,2024-09-30,Asia Pacific,India,Electronics,4K Monitor,Small Business,Online,1,419.93,0.0,419.93,294.0,125.93
+ORD-10435,2024-10-01,North America,United States,Software,Security Plan,Consumer,Retail,3,297.36,0.05,847.48,288.0,559.48
+ORD-10436,2024-10-01,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Online,2,33.2,0.0,66.4,32.0,34.4
+ORD-10437,2024-10-04,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Retail,5,18.36,0.0,91.8,40.5,51.3
+ORD-10438,2024-10-04,Europe,Germany,Electronics,4K Monitor,Corporate,Online,5,424.24,0.0,2121.2,1470.0,651.2
+ORD-10439,2024-10-05,Europe,France,Electronics,Laptop Pro,Consumer,Online,3,1164.61,0.1,3144.45,2592.0,552.45
+ORD-10440,2024-10-06,Asia Pacific,India,Furniture,Ergo Chair,Corporate,Online,4,339.3,0.0,1357.2,884.0,473.2
+ORD-10441,2024-10-07,Asia Pacific,Japan,Electronics,4K Monitor,Corporate,Online,2,425.77,0.0,851.54,588.0,263.54
+ORD-10442,2024-10-07,Europe,United Kingdom,Office Supplies,Ink Cartridge,Consumer,Retail,1,63.35,0.0,63.35,37.12,26.23
+ORD-10443,2024-10-08,North America,United States,Furniture,Bookshelf,Consumer,Online,2,178.72,0.05,339.57,216.0,123.57
+ORD-10444,2024-10-09,North America,Canada,Electronics,Smart Watch,Consumer,Online,2,266.99,0.05,507.28,322.4,184.88
+ORD-10445,2024-10-10,North America,United States,Furniture,Bookshelf,Corporate,Online,3,180.45,0.05,514.28,324.0,190.28
+ORD-10446,2024-10-12,Europe,France,Electronics,Laptop Pro,Consumer,Online,1,1216.5,0.0,1216.5,864.0,352.5
+ORD-10447,2024-10-12,Asia Pacific,Japan,Furniture,Ergo Chair,Consumer,Retail,3,342.62,0.0,1027.86,663.0,364.86
+ORD-10448,2024-10-13,North America,Canada,Software,Analytics Suite,Consumer,Online,5,853.97,0.0,4269.85,1350.0,2919.85
+ORD-10449,2024-10-14,Latin America,Mexico,Furniture,Bookshelf,Consumer,Online,1,186.6,0.0,186.6,108.0,78.6
+ORD-10450,2024-10-17,North America,Canada,Electronics,Laptop Pro,Consumer,Online,1,1153.46,0.0,1153.46,864.0,289.46
+ORD-10451,2024-10-17,North America,Canada,Office Supplies,Notebook Pack,Corporate,Retail,1,17.81,0.05,16.92,8.1,8.82
+ORD-10452,2024-10-19,North America,United States,Electronics,Laptop Pro,Consumer,Retail,3,1227.3,0.0,3681.9,2592.0,1089.9
+ORD-10453,2024-10-20,North America,Canada,Electronics,Wireless Earbuds,Corporate,Online,5,164.3,0.0,821.5,412.5,409.0
+ORD-10454,2024-10-21,Europe,United Kingdom,Electronics,Laptop Pro,Consumer,Partner,1,1213.44,0.05,1152.77,864.0,288.77
+ORD-10455,2024-10-21,North America,United States,Furniture,Ergo Chair,Consumer,Retail,2,342.38,0.1,616.28,442.0,174.28
+ORD-10456,2024-10-23,North America,United States,Furniture,Standing Desk,Corporate,Partner,3,613.37,0.15,1564.09,1246.2,317.89
+ORD-10457,2024-10-23,North America,United States,Furniture,Standing Desk,Corporate,Retail,2,592.83,0.1,1067.09,830.8,236.29
+ORD-10458,2024-10-23,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,2,150.06,0.0,300.12,165.0,135.12
+ORD-10459,2024-10-25,North America,Canada,Electronics,4K Monitor,Corporate,Online,4,445.34,0.0,1781.36,1176.0,605.36
+ORD-10460,2024-10-25,North America,United States,Electronics,Laptop Pro,Corporate,Retail,2,1153.89,0.05,2192.39,1728.0,464.39
+ORD-10461,2024-10-25,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Online,1,155.05,0.0,155.05,82.5,72.55
+ORD-10462,2024-10-26,Asia Pacific,Australia,Software,Security Plan,Small Business,Retail,3,306.56,0.05,873.7,288.0,585.7
+ORD-10463,2024-10-26,Asia Pacific,Australia,Software,Security Plan,Consumer,Partner,3,297.59,0.0,892.77,288.0,604.77
+ORD-10464,2024-10-27,Latin America,Brazil,Software,Security Plan,Consumer,Online,4,311.79,0.05,1184.8,384.0,800.8
+ORD-10465,2024-10-27,North America,United States,Office Supplies,Desk Organizer,Consumer,Partner,3,30.31,0.0,90.93,48.0,42.93
+ORD-10466,2024-10-28,North America,United States,Electronics,Smart Watch,Consumer,Retail,2,265.58,0.15,451.49,322.4,129.09
+ORD-10467,2024-10-30,North America,Canada,Software,Analytics Suite,Corporate,Retail,5,903.47,0.0,4517.35,1350.0,3167.35
+ORD-10468,2024-10-30,Europe,Germany,Software,Security Plan,Corporate,Partner,2,289.38,0.1,520.88,192.0,328.88
+ORD-10469,2024-10-30,North America,Canada,Office Supplies,Desk Organizer,Small Business,Partner,2,32.36,0.05,61.48,32.0,29.48
+ORD-10470,2024-10-30,Latin America,Brazil,Furniture,Standing Desk,Small Business,Online,5,646.62,0.05,3071.44,2077.0,994.44
+ORD-10471,2024-10-31,North America,Canada,Electronics,Laptop Pro,Consumer,Online,2,1188.93,0.05,2258.97,1728.0,530.97
+ORD-10472,2024-10-31,North America,Canada,Electronics,Smart Watch,Small Business,Online,1,256.3,0.2,205.04,161.2,43.84
+ORD-10473,2024-10-31,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Retail,1,154.05,0.0,154.05,82.5,71.55
+ORD-10474,2024-11-01,Europe,United Kingdom,Furniture,Standing Desk,Consumer,Online,4,594.72,0.05,2259.94,1661.6,598.34
+ORD-10475,2024-11-01,Latin America,Mexico,Furniture,Standing Desk,Corporate,Online,5,653.34,0.05,3103.37,2077.0,1026.37
+ORD-10476,2024-11-01,North America,Canada,Office Supplies,Ink Cartridge,Small Business,Retail,4,63.0,0.15,214.2,148.48,65.72
+ORD-10477,2024-11-01,North America,Canada,Electronics,Smart Watch,Corporate,Online,6,268.74,0.1,1451.2,967.2,484.0
+ORD-10478,2024-11-01,North America,Canada,Furniture,Bookshelf,Small Business,Online,6,184.27,0.05,1050.34,648.0,402.34
+ORD-10479,2024-11-01,Europe,United Kingdom,Software,Analytics Suite,Corporate,Online,3,915.81,0.0,2747.43,810.0,1937.43
+ORD-10480,2024-11-02,North America,United States,Office Supplies,Ink Cartridge,Small Business,Online,2,61.83,0.1,111.29,74.24,37.05
+ORD-10481,2024-11-05,Europe,France,Furniture,Ergo Chair,Corporate,Retail,2,347.49,0.05,660.23,442.0,218.23
+ORD-10482,2024-11-05,Europe,United Kingdom,Furniture,Standing Desk,Consumer,Retail,3,594.67,0.0,1784.01,1246.2,537.81
+ORD-10483,2024-11-06,Europe,United Kingdom,Electronics,4K Monitor,Small Business,Online,4,418.24,0.05,1589.31,1176.0,413.31
+ORD-10484,2024-11-08,Europe,Germany,Software,Security Plan,Corporate,Online,2,288.08,0.05,547.35,192.0,355.35
+ORD-10485,2024-11-09,Europe,France,Office Supplies,Notebook Pack,Small Business,Online,2,18.92,0.05,35.95,16.2,19.75
+ORD-10486,2024-11-10,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Online,3,158.09,0.0,474.27,247.5,226.77
+ORD-10487,2024-11-10,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,2,17.79,0.0,35.58,16.2,19.38
+ORD-10488,2024-11-10,Latin America,Brazil,Office Supplies,Notebook Pack,Consumer,Online,5,18.15,0.15,77.14,40.5,36.64
+ORD-10489,2024-11-11,North America,Canada,Office Supplies,Desk Organizer,Consumer,Online,2,31.1,0.1,55.98,32.0,23.98
+ORD-10490,2024-11-11,Europe,France,Electronics,Wireless Earbuds,Consumer,Online,7,157.09,0.0,1099.63,577.5,522.13
+ORD-10491,2024-11-12,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,3,145.49,0.0,436.47,247.5,188.97
+ORD-10492,2024-11-12,Europe,United Kingdom,Software,Analytics Suite,Small Business,Online,4,927.22,0.1,3337.99,1080.0,2257.99
+ORD-10493,2024-11-12,Asia Pacific,India,Electronics,4K Monitor,Small Business,Online,2,440.69,0.1,793.24,588.0,205.24
+ORD-10494,2024-11-12,Europe,France,Software,Security Plan,Consumer,Partner,2,306.52,0.05,582.39,192.0,390.39
+ORD-10495,2024-11-12,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,3,62.81,0.05,179.01,111.36,67.65
+ORD-10496,2024-11-12,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Retail,5,17.62,0.1,79.29,40.5,38.79
+ORD-10497,2024-11-13,Asia Pacific,Australia,Electronics,4K Monitor,Consumer,Online,3,424.92,0.0,1274.76,882.0,392.76
+ORD-10498,2024-11-13,Asia Pacific,India,Furniture,Standing Desk,Corporate,Online,3,617.07,0.0,1851.21,1246.2,605.01
+ORD-10499,2024-11-13,Latin America,Brazil,Electronics,4K Monitor,Small Business,Retail,2,427.1,0.0,854.2,588.0,266.2
+ORD-10500,2024-11-14,Asia Pacific,India,Software,Analytics Suite,Consumer,Retail,4,864.57,0.15,2939.54,1080.0,1859.54
+ORD-10501,2024-11-14,North America,United States,Office Supplies,Notebook Pack,Consumer,Online,2,17.87,0.05,33.95,16.2,17.75
+ORD-10502,2024-11-15,Europe,United Kingdom,Furniture,Ergo Chair,Consumer,Retail,5,330.47,0.0,1652.35,1105.0,547.35
+ORD-10503,2024-11-15,Europe,France,Furniture,Ergo Chair,Small Business,Online,1,320.91,0.0,320.91,221.0,99.91
+ORD-10504,2024-11-16,Asia Pacific,Japan,Furniture,Standing Desk,Small Business,Online,1,574.68,0.05,545.95,415.4,130.55
+ORD-10505,2024-11-16,North America,United States,Electronics,Laptop Pro,Small Business,Retail,2,1216.07,0.1,2188.93,1728.0,460.93
+ORD-10506,2024-11-16,Asia Pacific,Australia,Electronics,Wireless Earbuds,Small Business,Online,5,152.96,0.05,726.56,412.5,314.06
+ORD-10507,2024-11-18,North America,Canada,Electronics,Laptop Pro,Consumer,Online,2,1203.96,0.1,2167.13,1728.0,439.13
+ORD-10508,2024-11-18,Asia Pacific,India,Software,Analytics Suite,Corporate,Retail,3,899.37,0.0,2698.11,810.0,1888.11
+ORD-10509,2024-11-19,Europe,United Kingdom,Electronics,Wireless Earbuds,Corporate,Online,2,153.26,0.05,291.19,165.0,126.19
+ORD-10510,2024-11-19,Europe,France,Electronics,4K Monitor,Corporate,Retail,2,397.64,0.15,675.99,588.0,87.99
+ORD-10511,2024-11-20,Europe,France,Electronics,Smart Watch,Corporate,Online,3,258.49,0.05,736.7,483.6,253.1
+ORD-10512,2024-11-21,Asia Pacific,India,Office Supplies,Ink Cartridge,Consumer,Partner,2,64.35,0.05,122.26,74.24,48.02
+ORD-10513,2024-11-21,Asia Pacific,Australia,Office Supplies,Desk Organizer,Small Business,Partner,1,32.64,0.0,32.64,16.0,16.64
+ORD-10514,2024-11-21,Europe,France,Furniture,Bookshelf,Consumer,Online,5,180.55,0.05,857.61,540.0,317.61
+ORD-10515,2024-11-21,North America,Canada,Electronics,Wireless Earbuds,Corporate,Retail,5,139.53,0.05,662.77,412.5,250.27
+ORD-10516,2024-11-22,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Retail,7,66.12,0.05,439.7,259.84,179.86
+ORD-10517,2024-11-22,Asia Pacific,Australia,Electronics,Smart Watch,Small Business,Retail,5,249.84,0.1,1124.28,806.0,318.28
+ORD-10518,2024-11-23,North America,Canada,Electronics,Laptop Pro,Consumer,Partner,4,1185.38,0.0,4741.52,3456.0,1285.52
+ORD-10519,2024-11-23,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,3,153.07,0.2,367.37,247.5,119.87
+ORD-10520,2024-11-23,Europe,France,Electronics,4K Monitor,Consumer,Retail,2,404.69,0.2,647.5,588.0,59.5
+ORD-10521,2024-11-24,North America,Canada,Office Supplies,Desk Organizer,Small Business,Retail,4,32.55,0.1,117.18,64.0,53.18
+ORD-10522,2024-11-24,North America,United States,Electronics,Laptop Pro,Corporate,Online,7,1244.82,0.0,8713.74,6048.0,2665.74
+ORD-10523,2024-11-24,Asia Pacific,India,Office Supplies,Desk Organizer,Consumer,Online,3,30.57,0.1,82.54,48.0,34.54
+ORD-10524,2024-11-24,Asia Pacific,India,Electronics,4K Monitor,Corporate,Online,5,422.56,0.0,2112.8,1470.0,642.8
+ORD-10525,2024-11-26,Latin America,Mexico,Software,Security Plan,Consumer,Online,2,306.0,0.05,581.4,192.0,389.4
+ORD-10526,2024-11-27,North America,Canada,Furniture,Ergo Chair,Small Business,Online,2,335.89,0.05,638.19,442.0,196.19
+ORD-10527,2024-11-27,North America,United States,Software,Analytics Suite,Consumer,Partner,5,906.43,0.1,4078.93,1350.0,2728.93
+ORD-10528,2024-11-28,Europe,Germany,Furniture,Ergo Chair,Consumer,Retail,2,320.72,0.0,641.44,442.0,199.44
+ORD-10529,2024-11-28,Europe,Germany,Office Supplies,Ink Cartridge,Small Business,Retail,4,62.67,0.0,250.68,148.48,102.2
+ORD-10530,2024-11-29,Latin America,Brazil,Office Supplies,Notebook Pack,Consumer,Online,3,18.76,0.0,56.28,24.3,31.98
+ORD-10531,2024-11-29,Asia Pacific,Japan,Software,Security Plan,Consumer,Retail,1,301.58,0.1,271.42,96.0,175.42
+ORD-10532,2024-11-30,Europe,United Kingdom,Electronics,Smart Watch,Corporate,Retail,4,247.15,0.0,988.6,644.8,343.8
+ORD-10533,2024-11-30,Europe,United Kingdom,Furniture,Bookshelf,Consumer,Retail,1,182.42,0.15,155.06,108.0,47.06
+ORD-10534,2024-12-01,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Online,5,17.28,0.0,86.4,40.5,45.9
+ORD-10535,2024-12-01,North America,United States,Furniture,Bookshelf,Corporate,Online,2,174.7,0.0,349.4,216.0,133.4
+ORD-10536,2024-12-01,Asia Pacific,Japan,Electronics,Laptop Pro,Consumer,Online,3,1164.76,0.15,2970.14,2592.0,378.14
+ORD-10537,2024-12-02,North America,United States,Furniture,Bookshelf,Consumer,Online,3,177.96,0.05,507.19,324.0,183.19
+ORD-10538,2024-12-03,Europe,France,Electronics,Wireless Earbuds,Corporate,Partner,5,144.69,0.05,687.28,412.5,274.78
+ORD-10539,2024-12-03,Latin America,Mexico,Electronics,Wireless Earbuds,Corporate,Retail,2,148.95,0.05,283.0,165.0,118.0
+ORD-10540,2024-12-03,North America,Canada,Office Supplies,Desk Organizer,Consumer,Online,3,33.21,0.05,94.65,48.0,46.65
+ORD-10541,2024-12-03,North America,Canada,Electronics,Laptop Pro,Consumer,Partner,3,1272.81,0.05,3627.51,2592.0,1035.51
+ORD-10542,2024-12-03,Latin America,Brazil,Electronics,4K Monitor,Consumer,Online,6,426.46,0.0,2558.76,1764.0,794.76
+ORD-10543,2024-12-04,Europe,United Kingdom,Software,Analytics Suite,Corporate,Online,2,882.06,0.2,1411.3,540.0,871.3
+ORD-10544,2024-12-06,North America,United States,Office Supplies,Notebook Pack,Consumer,Partner,3,17.65,0.1,47.65,24.3,23.35
+ORD-10545,2024-12-06,Asia Pacific,India,Software,Analytics Suite,Consumer,Online,1,909.5,0.0,909.5,270.0,639.5
+ORD-10546,2024-12-06,North America,Canada,Furniture,Standing Desk,Small Business,Partner,4,595.22,0.0,2380.88,1661.6,719.28
+ORD-10547,2024-12-06,Europe,France,Electronics,4K Monitor,Small Business,Online,6,414.41,0.1,2237.81,1764.0,473.81
+ORD-10548,2024-12-07,North America,Canada,Office Supplies,Notebook Pack,Corporate,Partner,2,18.4,0.1,33.12,16.2,16.92
+ORD-10549,2024-12-08,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,3,149.05,0.0,447.15,247.5,199.65
+ORD-10550,2024-12-08,North America,Canada,Office Supplies,Notebook Pack,Corporate,Online,5,18.87,0.0,94.35,40.5,53.85
+ORD-10551,2024-12-08,North America,Canada,Software,Security Plan,Small Business,Online,1,311.5,0.0,311.5,96.0,215.5
+ORD-10552,2024-12-09,Latin America,Brazil,Office Supplies,Notebook Pack,Consumer,Retail,5,18.0,0.0,90.0,40.5,49.5
+ORD-10553,2024-12-10,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Partner,5,62.66,0.2,250.64,185.6,65.04
+ORD-10554,2024-12-11,North America,Canada,Office Supplies,Ink Cartridge,Corporate,Partner,8,64.19,0.05,487.84,296.96,190.88
+ORD-10555,2024-12-12,North America,United States,Office Supplies,Ink Cartridge,Small Business,Online,6,64.57,0.2,309.94,222.72,87.22
+ORD-10556,2024-12-12,Asia Pacific,Australia,Office Supplies,Notebook Pack,Corporate,Retail,3,17.21,0.15,43.89,24.3,19.59
+ORD-10557,2024-12-13,North America,United States,Electronics,Wireless Earbuds,Corporate,Online,5,162.2,0.1,729.9,412.5,317.4
+ORD-10558,2024-12-13,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Retail,4,147.42,0.05,560.2,330.0,230.2
+ORD-10559,2024-12-13,Asia Pacific,India,Electronics,Wireless Earbuds,Consumer,Partner,3,155.08,0.2,372.19,247.5,124.69
+ORD-10560,2024-12-14,Europe,Germany,Office Supplies,Desk Organizer,Consumer,Partner,2,30.72,0.1,55.3,32.0,23.3
+ORD-10561,2024-12-14,North America,United States,Office Supplies,Ink Cartridge,Consumer,Partner,2,63.75,0.0,127.5,74.24,53.26
+ORD-10562,2024-12-15,Europe,United Kingdom,Electronics,4K Monitor,Corporate,Online,4,417.52,0.05,1586.58,1176.0,410.58
+ORD-10563,2024-12-15,North America,United States,Software,Security Plan,Corporate,Retail,3,298.18,0.2,715.63,288.0,427.63
+ORD-10564,2024-12-16,Latin America,Brazil,Electronics,Smart Watch,Consumer,Online,2,262.17,0.1,471.91,322.4,149.51
+ORD-10565,2024-12-17,North America,United States,Electronics,Smart Watch,Consumer,Online,3,256.73,0.1,693.17,483.6,209.57
+ORD-10566,2024-12-18,North America,Canada,Office Supplies,Notebook Pack,Corporate,Online,3,18.24,0.15,46.51,24.3,22.21
+ORD-10567,2024-12-18,Europe,France,Furniture,Bookshelf,Corporate,Online,2,171.11,0.1,308.0,216.0,92.0
+ORD-10568,2024-12-21,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Online,3,31.02,0.05,88.41,48.0,40.41
+ORD-10569,2024-12-21,North America,United States,Furniture,Bookshelf,Corporate,Retail,2,187.54,0.15,318.82,216.0,102.82
+ORD-10570,2024-12-22,North America,Canada,Office Supplies,Desk Organizer,Corporate,Online,1,30.21,0.0,30.21,16.0,14.21
+ORD-10571,2024-12-22,North America,United States,Electronics,Laptop Pro,Small Business,Online,2,1240.41,0.2,1984.66,1728.0,256.66
+ORD-10572,2024-12-23,Europe,Germany,Electronics,Smart Watch,Corporate,Retail,1,254.1,0.0,254.1,161.2,92.9
+ORD-10573,2024-12-23,North America,United States,Software,Analytics Suite,Consumer,Retail,4,886.4,0.0,3545.6,1080.0,2465.6
+ORD-10574,2024-12-24,Asia Pacific,India,Office Supplies,Notebook Pack,Corporate,Partner,3,18.34,0.0,55.02,24.3,30.72
+ORD-10575,2024-12-25,North America,Canada,Furniture,Standing Desk,Consumer,Online,2,598.55,0.1,1077.39,830.8,246.59
+ORD-10576,2024-12-25,North America,Canada,Electronics,Laptop Pro,Small Business,Online,3,1241.07,0.1,3350.89,2592.0,758.89
+ORD-10577,2024-12-25,North America,Canada,Office Supplies,Ink Cartridge,Corporate,Online,5,59.01,0.0,295.05,185.6,109.45
+ORD-10578,2024-12-26,Europe,France,Electronics,Smart Watch,Corporate,Online,4,271.15,0.0,1084.6,644.8,439.8
+ORD-10579,2024-12-26,North America,United States,Office Supplies,Ink Cartridge,Corporate,Retail,2,64.73,0.1,116.51,74.24,42.27
+ORD-10580,2024-12-26,Europe,Germany,Electronics,Smart Watch,Corporate,Partner,2,259.41,0.05,492.88,322.4,170.48
+ORD-10581,2024-12-27,Europe,Germany,Electronics,Smart Watch,Consumer,Retail,5,270.7,0.0,1353.5,806.0,547.5
+ORD-10582,2024-12-27,Europe,United Kingdom,Office Supplies,Desk Organizer,Small Business,Retail,1,31.66,0.0,31.66,16.0,15.66
+ORD-10583,2024-12-29,Asia Pacific,Japan,Electronics,Laptop Pro,Consumer,Online,1,1263.77,0.1,1137.39,864.0,273.39
+ORD-10584,2024-12-29,North America,Canada,Office Supplies,Desk Organizer,Consumer,Retail,6,32.68,0.2,156.86,96.0,60.86
+ORD-10585,2024-12-30,Europe,France,Office Supplies,Desk Organizer,Small Business,Retail,1,31.05,0.05,29.5,16.0,13.5
+ORD-10586,2024-12-30,Asia Pacific,India,Office Supplies,Ink Cartridge,Small Business,Online,3,64.89,0.05,184.94,111.36,73.58
+ORD-10587,2024-12-30,Latin America,Mexico,Electronics,Smart Watch,Small Business,Retail,2,248.99,0.0,497.98,322.4,175.58
+ORD-10588,2024-12-31,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Corporate,Partner,3,67.02,0.0,201.06,111.36,89.7
+ORD-10589,2024-12-31,North America,United States,Software,Security Plan,Consumer,Online,2,304.51,0.0,609.02,192.0,417.02
+ORD-10590,2024-12-31,North America,Canada,Furniture,Ergo Chair,Consumer,Partner,1,349.12,0.2,279.3,221.0,58.3
+ORD-10591,2025-01-01,North America,Canada,Electronics,Smart Watch,Small Business,Partner,2,257.2,0.2,411.52,322.4,89.12
+ORD-10592,2025-01-02,Latin America,Brazil,Furniture,Bookshelf,Corporate,Partner,3,174.62,0.05,497.67,324.0,173.67
+ORD-10593,2025-01-02,Asia Pacific,India,Office Supplies,Desk Organizer,Small Business,Partner,5,30.25,0.05,143.69,80.0,63.69
+ORD-10594,2025-01-02,Asia Pacific,Australia,Electronics,Smart Watch,Consumer,Retail,2,255.05,0.05,484.6,322.4,162.2
+ORD-10595,2025-01-03,Latin America,Brazil,Electronics,Wireless Earbuds,Consumer,Retail,1,147.76,0.0,147.76,82.5,65.26
+ORD-10596,2025-01-03,Asia Pacific,India,Office Supplies,Notebook Pack,Corporate,Online,5,18.69,0.1,84.11,40.5,43.61
+ORD-10597,2025-01-03,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,2,18.1,0.1,32.58,16.2,16.38
+ORD-10598,2025-01-03,North America,United States,Electronics,Smart Watch,Small Business,Retail,5,236.71,0.15,1006.02,806.0,200.02
+ORD-10599,2025-01-03,Asia Pacific,Japan,Electronics,Wireless Earbuds,Corporate,Online,1,149.71,0.05,142.22,82.5,59.72
+ORD-10600,2025-01-04,Asia Pacific,Japan,Electronics,Wireless Earbuds,Corporate,Retail,4,151.19,0.05,574.52,330.0,244.52
+ORD-10601,2025-01-04,North America,Canada,Electronics,Laptop Pro,Corporate,Retail,1,1180.95,0.15,1003.81,864.0,139.81
+ORD-10602,2025-01-06,Europe,Germany,Software,Security Plan,Corporate,Retail,2,296.53,0.15,504.1,192.0,312.1
+ORD-10603,2025-01-06,North America,Canada,Furniture,Bookshelf,Consumer,Retail,3,173.85,0.0,521.55,324.0,197.55
+ORD-10604,2025-01-06,Europe,Germany,Office Supplies,Desk Organizer,Corporate,Online,2,31.36,0.0,62.72,32.0,30.72
+ORD-10605,2025-01-06,Europe,United Kingdom,Electronics,Wireless Earbuds,Corporate,Retail,2,151.86,0.0,303.72,165.0,138.72
+ORD-10606,2025-01-09,Asia Pacific,India,Office Supplies,Ink Cartridge,Consumer,Partner,4,62.97,0.0,251.88,148.48,103.4
+ORD-10607,2025-01-09,North America,United States,Electronics,Smart Watch,Consumer,Partner,3,245.49,0.05,699.65,483.6,216.05
+ORD-10608,2025-01-10,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Retail,2,64.42,0.0,128.84,74.24,54.6
+ORD-10609,2025-01-10,Europe,France,Software,Security Plan,Corporate,Partner,3,299.63,0.15,764.06,288.0,476.06
+ORD-10610,2025-01-11,North America,United States,Office Supplies,Ink Cartridge,Consumer,Partner,3,60.47,0.05,172.34,111.36,60.98
+ORD-10611,2025-01-11,Europe,Germany,Furniture,Standing Desk,Consumer,Online,2,635.82,0.0,1271.64,830.8,440.84
+ORD-10612,2025-01-12,Europe,France,Software,Analytics Suite,Corporate,Retail,2,862.79,0.15,1466.74,540.0,926.74
+ORD-10613,2025-01-12,Europe,Germany,Furniture,Ergo Chair,Corporate,Online,5,335.13,0.05,1591.87,1105.0,486.87
+ORD-10614,2025-01-13,Europe,United Kingdom,Electronics,Smart Watch,Small Business,Online,1,263.12,0.15,223.65,161.2,62.45
+ORD-10615,2025-01-14,North America,United States,Office Supplies,Desk Organizer,Corporate,Online,2,32.7,0.1,58.86,32.0,26.86
+ORD-10616,2025-01-14,Asia Pacific,India,Furniture,Ergo Chair,Consumer,Partner,2,340.18,0.05,646.34,442.0,204.34
+ORD-10617,2025-01-14,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Corporate,Partner,3,65.78,0.1,177.61,111.36,66.25
+ORD-10618,2025-01-15,Asia Pacific,Japan,Electronics,4K Monitor,Consumer,Retail,3,427.49,0.1,1154.22,882.0,272.22
+ORD-10619,2025-01-15,Latin America,Brazil,Office Supplies,Desk Organizer,Consumer,Partner,2,30.64,0.1,55.15,32.0,23.15
+ORD-10620,2025-01-16,Europe,France,Electronics,Laptop Pro,Consumer,Online,3,1229.99,0.0,3689.97,2592.0,1097.97
+ORD-10621,2025-01-16,Latin America,Brazil,Software,Analytics Suite,Small Business,Partner,3,886.11,0.1,2392.5,810.0,1582.5
+ORD-10622,2025-01-16,Europe,Germany,Furniture,Ergo Chair,Consumer,Partner,2,331.83,0.0,663.66,442.0,221.66
+ORD-10623,2025-01-17,Europe,United Kingdom,Electronics,Laptop Pro,Consumer,Online,1,1250.79,0.15,1063.17,864.0,199.17
+ORD-10624,2025-01-18,North America,United States,Furniture,Bookshelf,Corporate,Online,1,193.07,0.0,193.07,108.0,85.07
+ORD-10625,2025-01-18,Asia Pacific,Japan,Furniture,Ergo Chair,Consumer,Retail,3,345.44,0.0,1036.32,663.0,373.32
+ORD-10626,2025-01-19,North America,Canada,Office Supplies,Notebook Pack,Consumer,Partner,3,17.81,0.1,48.09,24.3,23.79
+ORD-10627,2025-01-19,Asia Pacific,Japan,Electronics,Laptop Pro,Corporate,Online,5,1181.97,0.15,5023.37,4320.0,703.37
+ORD-10628,2025-01-21,Europe,France,Office Supplies,Notebook Pack,Small Business,Retail,4,18.36,0.1,66.1,32.4,33.7
+ORD-10629,2025-01-22,Latin America,Brazil,Furniture,Standing Desk,Consumer,Online,1,603.91,0.1,543.52,415.4,128.12
+ORD-10630,2025-01-22,Asia Pacific,India,Software,Security Plan,Corporate,Partner,1,302.67,0.0,302.67,96.0,206.67
+ORD-10631,2025-01-22,Latin America,Mexico,Office Supplies,Notebook Pack,Corporate,Online,2,18.22,0.15,30.97,16.2,14.77
+ORD-10632,2025-01-22,North America,United States,Office Supplies,Notebook Pack,Consumer,Retail,4,18.25,0.1,65.7,32.4,33.3
+ORD-10633,2025-01-23,Asia Pacific,Australia,Office Supplies,Desk Organizer,Corporate,Retail,4,30.96,0.05,117.65,64.0,53.65
+ORD-10634,2025-01-23,Latin America,Mexico,Furniture,Standing Desk,Small Business,Online,2,619.87,0.05,1177.75,830.8,346.95
+ORD-10635,2025-01-24,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Retail,3,30.61,0.05,87.24,48.0,39.24
+ORD-10636,2025-01-25,North America,United States,Electronics,Laptop Pro,Corporate,Online,6,1203.32,0.0,7219.92,5184.0,2035.92
+ORD-10637,2025-01-26,Europe,Germany,Furniture,Bookshelf,Corporate,Online,2,190.74,0.05,362.41,216.0,146.41
+ORD-10638,2025-01-26,Asia Pacific,Australia,Electronics,Smart Watch,Consumer,Retail,2,246.44,0.15,418.95,322.4,96.55
+ORD-10639,2025-01-27,North America,Canada,Furniture,Bookshelf,Consumer,Online,2,179.51,0.1,323.12,216.0,107.12
+ORD-10640,2025-01-28,Europe,France,Furniture,Standing Desk,Consumer,Online,3,601.66,0.2,1443.98,1246.2,197.78
+ORD-10641,2025-01-29,North America,United States,Software,Analytics Suite,Small Business,Online,2,930.58,0.05,1768.1,540.0,1228.1
+ORD-10642,2025-01-29,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,5,66.78,0.1,300.51,185.6,114.91
+ORD-10643,2025-01-30,Europe,United Kingdom,Software,Security Plan,Corporate,Online,1,309.58,0.1,278.62,96.0,182.62
+ORD-10644,2025-01-30,Latin America,Brazil,Office Supplies,Notebook Pack,Consumer,Online,1,18.42,0.15,15.66,8.1,7.56
+ORD-10645,2025-01-31,North America,United States,Electronics,Wireless Earbuds,Consumer,Retail,1,151.39,0.0,151.39,82.5,68.89
+ORD-10646,2025-01-31,North America,United States,Office Supplies,Notebook Pack,Consumer,Retail,4,17.78,0.05,67.56,32.4,35.16
+ORD-10647,2025-02-01,Europe,France,Office Supplies,Notebook Pack,Small Business,Online,3,18.11,0.1,48.9,24.3,24.6
+ORD-10648,2025-02-01,North America,Canada,Furniture,Ergo Chair,Consumer,Online,6,337.58,0.1,1822.93,1326.0,496.93
+ORD-10649,2025-02-01,Europe,France,Furniture,Ergo Chair,Consumer,Online,2,331.09,0.15,562.85,442.0,120.85
+ORD-10650,2025-02-02,Europe,France,Furniture,Standing Desk,Consumer,Online,2,620.27,0.0,1240.54,830.8,409.74
+ORD-10651,2025-02-02,North America,Canada,Electronics,Laptop Pro,Consumer,Online,1,1203.02,0.1,1082.72,864.0,218.72
+ORD-10652,2025-02-03,North America,United States,Electronics,Laptop Pro,Corporate,Online,3,1231.9,0.1,3326.13,2592.0,734.13
+ORD-10653,2025-02-03,North America,United States,Electronics,4K Monitor,Consumer,Online,3,409.78,0.0,1229.34,882.0,347.34
+ORD-10654,2025-02-03,North America,United States,Furniture,Ergo Chair,Small Business,Retail,2,338.81,0.0,677.62,442.0,235.62
+ORD-10655,2025-02-04,North America,United States,Office Supplies,Desk Organizer,Consumer,Online,4,31.58,0.05,120.0,64.0,56.0
+ORD-10656,2025-02-04,Europe,France,Office Supplies,Notebook Pack,Corporate,Online,6,17.71,0.05,100.95,48.6,52.35
+ORD-10657,2025-02-07,North America,Canada,Office Supplies,Notebook Pack,Corporate,Partner,5,17.84,0.1,80.28,40.5,39.78
+ORD-10658,2025-02-07,Europe,France,Electronics,4K Monitor,Small Business,Online,3,431.91,0.1,1166.16,882.0,284.16
+ORD-10659,2025-02-08,Europe,United Kingdom,Furniture,Standing Desk,Consumer,Online,4,598.85,0.05,2275.63,1661.6,614.03
+ORD-10660,2025-02-08,North America,Canada,Electronics,Laptop Pro,Small Business,Online,3,1241.67,0.1,3352.51,2592.0,760.51
+ORD-10661,2025-02-08,North America,Canada,Electronics,Laptop Pro,Consumer,Partner,4,1183.32,0.0,4733.28,3456.0,1277.28
+ORD-10662,2025-02-09,North America,United States,Office Supplies,Desk Organizer,Small Business,Retail,2,33.05,0.0,66.1,32.0,34.1
+ORD-10663,2025-02-09,North America,United States,Electronics,Wireless Earbuds,Small Business,Online,3,151.43,0.0,454.29,247.5,206.79
+ORD-10664,2025-02-09,Europe,United Kingdom,Electronics,Wireless Earbuds,Corporate,Retail,2,149.24,0.15,253.71,165.0,88.71
+ORD-10665,2025-02-09,Asia Pacific,Australia,Electronics,Wireless Earbuds,Consumer,Partner,4,151.17,0.05,574.45,330.0,244.45
+ORD-10666,2025-02-09,Europe,United Kingdom,Electronics,4K Monitor,Corporate,Online,4,424.74,0.05,1614.01,1176.0,438.01
+ORD-10667,2025-02-10,North America,Canada,Electronics,Smart Watch,Corporate,Retail,3,281.09,0.2,674.62,483.6,191.02
+ORD-10668,2025-02-10,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Online,3,64.2,0.1,173.34,111.36,61.98
+ORD-10669,2025-02-11,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Online,5,33.88,0.0,169.4,80.0,89.4
+ORD-10670,2025-02-12,North America,Canada,Software,Security Plan,Corporate,Online,6,310.71,0.15,1584.62,576.0,1008.62
+ORD-10671,2025-02-16,Asia Pacific,Australia,Furniture,Standing Desk,Small Business,Retail,2,576.54,0.0,1153.08,830.8,322.28
+ORD-10672,2025-02-16,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Online,1,32.83,0.2,26.26,16.0,10.26
+ORD-10673,2025-02-16,Latin America,Mexico,Software,Analytics Suite,Corporate,Retail,3,915.62,0.05,2609.52,810.0,1799.52
+ORD-10674,2025-02-16,Asia Pacific,Japan,Electronics,Laptop Pro,Small Business,Online,2,1263.8,0.0,2527.6,1728.0,799.6
+ORD-10675,2025-02-16,North America,United States,Software,Security Plan,Corporate,Online,3,312.8,0.0,938.4,288.0,650.4
+ORD-10676,2025-02-17,North America,Canada,Office Supplies,Desk Organizer,Consumer,Partner,3,32.04,0.0,96.12,48.0,48.12
+ORD-10677,2025-02-17,Europe,United Kingdom,Office Supplies,Desk Organizer,Small Business,Partner,1,31.89,0.0,31.89,16.0,15.89
+ORD-10678,2025-02-18,Europe,United Kingdom,Software,Security Plan,Small Business,Online,2,295.24,0.15,501.91,192.0,309.91
+ORD-10679,2025-02-19,Europe,United Kingdom,Software,Analytics Suite,Corporate,Online,3,894.88,0.05,2550.41,810.0,1740.41
+ORD-10680,2025-02-20,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,3,149.36,0.1,403.27,247.5,155.77
+ORD-10681,2025-02-21,North America,Canada,Office Supplies,Desk Organizer,Corporate,Retail,2,32.14,0.0,64.28,32.0,32.28
+ORD-10682,2025-02-21,Europe,United Kingdom,Software,Security Plan,Corporate,Online,2,300.97,0.15,511.65,192.0,319.65
+ORD-10683,2025-02-21,Europe,Germany,Office Supplies,Ink Cartridge,Consumer,Partner,1,65.6,0.1,59.04,37.12,21.92
+ORD-10684,2025-02-21,Europe,France,Electronics,Smart Watch,Corporate,Online,1,251.37,0.15,213.66,161.2,52.46
+ORD-10685,2025-02-23,Asia Pacific,India,Office Supplies,Desk Organizer,Consumer,Partner,2,30.96,0.05,58.82,32.0,26.82
+ORD-10686,2025-02-25,North America,Canada,Electronics,Laptop Pro,Consumer,Online,5,1186.42,0.0,5932.1,4320.0,1612.1
+ORD-10687,2025-02-25,Latin America,Mexico,Office Supplies,Ink Cartridge,Corporate,Retail,2,63.99,0.1,115.18,74.24,40.94
+ORD-10688,2025-02-26,Asia Pacific,India,Office Supplies,Desk Organizer,Small Business,Online,3,31.93,0.0,95.79,48.0,47.79
+ORD-10689,2025-02-26,North America,United States,Electronics,Smart Watch,Corporate,Online,3,248.59,0.0,745.77,483.6,262.17
+ORD-10690,2025-02-27,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Retail,2,18.18,0.0,36.36,16.2,20.16
+ORD-10691,2025-02-28,Asia Pacific,India,Electronics,Laptop Pro,Consumer,Online,1,1150.97,0.05,1093.42,864.0,229.42
+ORD-10692,2025-02-28,Europe,Germany,Furniture,Standing Desk,Consumer,Retail,2,613.92,0.0,1227.84,830.8,397.04
+ORD-10693,2025-03-01,Europe,France,Software,Analytics Suite,Corporate,Online,4,896.2,0.0,3584.8,1080.0,2504.8
+ORD-10694,2025-03-02,Europe,Germany,Electronics,Wireless Earbuds,Small Business,Retail,4,150.83,0.0,603.32,330.0,273.32
+ORD-10695,2025-03-04,Latin America,Mexico,Office Supplies,Notebook Pack,Consumer,Online,4,17.72,0.0,70.88,32.4,38.48
+ORD-10696,2025-03-04,Europe,France,Furniture,Ergo Chair,Consumer,Online,2,358.01,0.15,608.62,442.0,166.62
+ORD-10697,2025-03-04,Asia Pacific,India,Office Supplies,Ink Cartridge,Corporate,Online,2,63.38,0.2,101.41,74.24,27.17
+ORD-10698,2025-03-04,Latin America,Brazil,Electronics,4K Monitor,Corporate,Retail,1,436.5,0.05,414.67,294.0,120.67
+ORD-10699,2025-03-05,North America,Canada,Software,Security Plan,Small Business,Partner,4,295.09,0.0,1180.36,384.0,796.36
+ORD-10700,2025-03-05,Europe,United Kingdom,Software,Analytics Suite,Consumer,Online,4,907.0,0.05,3446.6,1080.0,2366.6
+ORD-10701,2025-03-06,Europe,United Kingdom,Electronics,4K Monitor,Corporate,Online,2,407.87,0.1,734.17,588.0,146.17
+ORD-10702,2025-03-06,Asia Pacific,India,Electronics,4K Monitor,Small Business,Online,3,417.42,0.15,1064.42,882.0,182.42
+ORD-10703,2025-03-07,North America,United States,Electronics,Laptop Pro,Small Business,Retail,2,1219.04,0.0,2438.08,1728.0,710.08
+ORD-10704,2025-03-07,Asia Pacific,Australia,Electronics,Smart Watch,Corporate,Online,1,256.5,0.0,256.5,161.2,95.3
+ORD-10705,2025-03-08,Asia Pacific,Japan,Office Supplies,Ink Cartridge,Consumer,Retail,2,63.78,0.0,127.56,74.24,53.32
+ORD-10706,2025-03-09,Asia Pacific,Australia,Electronics,Laptop Pro,Corporate,Retail,6,1188.04,0.0,7128.24,5184.0,1944.24
+ORD-10707,2025-03-09,Europe,Germany,Office Supplies,Desk Organizer,Consumer,Online,3,33.2,0.15,84.66,48.0,36.66
+ORD-10708,2025-03-11,North America,Canada,Furniture,Standing Desk,Consumer,Online,2,635.26,0.05,1206.99,830.8,376.19
+ORD-10709,2025-03-11,Europe,France,Furniture,Bookshelf,Consumer,Partner,2,182.67,0.1,328.81,216.0,112.81
+ORD-10710,2025-03-12,North America,Canada,Electronics,4K Monitor,Consumer,Retail,3,415.62,0.15,1059.83,882.0,177.83
+ORD-10711,2025-03-12,Asia Pacific,Japan,Office Supplies,Desk Organizer,Small Business,Partner,3,32.9,0.15,83.89,48.0,35.89
+ORD-10712,2025-03-12,Europe,Germany,Electronics,Smart Watch,Consumer,Partner,5,263.29,0.15,1118.98,806.0,312.98
+ORD-10713,2025-03-13,North America,United States,Electronics,Laptop Pro,Corporate,Retail,4,1165.55,0.15,3962.87,3456.0,506.87
+ORD-10714,2025-03-13,North America,Canada,Electronics,Wireless Earbuds,Consumer,Retail,3,143.95,0.1,388.66,247.5,141.16
+ORD-10715,2025-03-14,Asia Pacific,India,Office Supplies,Desk Organizer,Corporate,Online,4,31.11,0.15,105.77,64.0,41.77
+ORD-10716,2025-03-15,North America,United States,Electronics,Laptop Pro,Corporate,Partner,3,1275.16,0.1,3442.93,2592.0,850.93
+ORD-10717,2025-03-16,Asia Pacific,Japan,Office Supplies,Desk Organizer,Consumer,Online,4,33.11,0.0,132.44,64.0,68.44
+ORD-10718,2025-03-16,North America,Canada,Electronics,Smart Watch,Corporate,Partner,3,260.74,0.2,625.78,483.6,142.18
+ORD-10719,2025-03-17,Europe,United Kingdom,Electronics,Smart Watch,Corporate,Online,1,245.88,0.15,209.0,161.2,47.8
+ORD-10720,2025-03-18,Asia Pacific,India,Electronics,Smart Watch,Consumer,Retail,3,259.49,0.0,778.47,483.6,294.87
+ORD-10721,2025-03-18,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Small Business,Online,2,63.79,0.15,108.44,74.24,34.2
+ORD-10722,2025-03-19,Europe,United Kingdom,Electronics,4K Monitor,Corporate,Retail,6,423.63,0.0,2541.78,1764.0,777.78
+ORD-10723,2025-03-19,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Online,3,17.52,0.2,42.05,24.3,17.75
+ORD-10724,2025-03-22,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Online,3,31.01,0.1,83.73,48.0,35.73
+ORD-10725,2025-03-22,North America,Canada,Furniture,Ergo Chair,Consumer,Partner,1,330.04,0.05,313.54,221.0,92.54
+ORD-10726,2025-03-23,Europe,France,Furniture,Standing Desk,Small Business,Online,5,624.74,0.05,2967.51,2077.0,890.51
+ORD-10727,2025-03-23,Latin America,Mexico,Office Supplies,Ink Cartridge,Small Business,Retail,3,64.38,0.05,183.48,111.36,72.12
+ORD-10728,2025-03-24,North America,United States,Electronics,Laptop Pro,Consumer,Online,1,1210.19,0.0,1210.19,864.0,346.19
+ORD-10729,2025-03-24,Europe,United Kingdom,Electronics,Laptop Pro,Consumer,Partner,2,1172.25,0.1,2110.05,1728.0,382.05
+ORD-10730,2025-03-24,Europe,United Kingdom,Furniture,Standing Desk,Corporate,Retail,3,615.25,0.2,1476.6,1246.2,230.4
+ORD-10731,2025-03-24,North America,United States,Furniture,Standing Desk,Corporate,Online,3,637.25,0.15,1624.99,1246.2,378.79
+ORD-10732,2025-03-25,North America,Canada,Software,Analytics Suite,Consumer,Online,5,892.92,0.0,4464.6,1350.0,3114.6
+ORD-10733,2025-03-25,Europe,France,Electronics,Laptop Pro,Consumer,Partner,3,1296.44,0.05,3694.85,2592.0,1102.85
+ORD-10734,2025-03-25,North America,United States,Office Supplies,Notebook Pack,Corporate,Partner,6,17.75,0.1,95.85,48.6,47.25
+ORD-10735,2025-03-26,Europe,France,Office Supplies,Desk Organizer,Small Business,Online,1,32.01,0.1,28.81,16.0,12.81
+ORD-10736,2025-03-28,North America,Canada,Software,Analytics Suite,Small Business,Partner,5,933.0,0.0,4665.0,1350.0,3315.0
+ORD-10737,2025-03-29,Europe,France,Furniture,Bookshelf,Consumer,Partner,2,177.75,0.15,302.18,216.0,86.18
+ORD-10738,2025-03-29,Asia Pacific,Japan,Electronics,Wireless Earbuds,Small Business,Online,5,152.33,0.15,647.4,412.5,234.9
+ORD-10739,2025-03-31,North America,Canada,Software,Analytics Suite,Corporate,Online,2,869.51,0.0,1739.02,540.0,1199.02
+ORD-10740,2025-04-01,Europe,United Kingdom,Furniture,Ergo Chair,Consumer,Online,4,333.33,0.1,1199.99,884.0,315.99
+ORD-10741,2025-04-02,North America,Canada,Electronics,Smart Watch,Corporate,Retail,3,271.09,0.1,731.94,483.6,248.34
+ORD-10742,2025-04-03,Asia Pacific,Japan,Electronics,Smart Watch,Corporate,Online,4,261.73,0.0,1046.92,644.8,402.12
+ORD-10743,2025-04-03,Asia Pacific,Japan,Furniture,Standing Desk,Corporate,Partner,5,636.79,0.1,2865.55,2077.0,788.55
+ORD-10744,2025-04-04,Europe,France,Electronics,Wireless Earbuds,Consumer,Retail,2,145.24,0.0,290.48,165.0,125.48
+ORD-10745,2025-04-04,North America,United States,Electronics,Wireless Earbuds,Corporate,Online,2,144.95,0.15,246.41,165.0,81.41
+ORD-10746,2025-04-04,Latin America,Brazil,Electronics,Wireless Earbuds,Corporate,Online,4,150.82,0.0,603.28,330.0,273.28
+ORD-10747,2025-04-05,Europe,France,Electronics,Laptop Pro,Consumer,Partner,4,1181.0,0.05,4487.8,3456.0,1031.8
+ORD-10748,2025-04-05,North America,United States,Furniture,Bookshelf,Small Business,Partner,3,177.66,0.15,453.03,324.0,129.03
+ORD-10749,2025-04-06,North America,Canada,Furniture,Ergo Chair,Small Business,Partner,4,327.19,0.0,1308.76,884.0,424.76
+ORD-10750,2025-04-06,North America,United States,Software,Analytics Suite,Consumer,Partner,2,897.13,0.0,1794.26,540.0,1254.26
+ORD-10751,2025-04-07,North America,United States,Office Supplies,Desk Organizer,Consumer,Online,1,31.15,0.2,24.92,16.0,8.92
+ORD-10752,2025-04-07,Europe,United Kingdom,Furniture,Bookshelf,Small Business,Online,2,184.33,0.1,331.79,216.0,115.79
+ORD-10753,2025-04-07,Europe,France,Furniture,Standing Desk,Consumer,Online,1,638.86,0.0,638.86,415.4,223.46
+ORD-10754,2025-04-08,North America,United States,Office Supplies,Ink Cartridge,Corporate,Partner,3,64.54,0.05,183.94,111.36,72.58
+ORD-10755,2025-04-08,North America,United States,Software,Analytics Suite,Corporate,Retail,3,884.83,0.0,2654.49,810.0,1844.49
+ORD-10756,2025-04-08,North America,United States,Electronics,Smart Watch,Corporate,Online,4,270.56,0.1,974.02,644.8,329.22
+ORD-10757,2025-04-08,North America,Canada,Furniture,Standing Desk,Small Business,Online,5,634.63,0.05,3014.49,2077.0,937.49
+ORD-10758,2025-04-08,Latin America,Brazil,Office Supplies,Ink Cartridge,Consumer,Partner,3,62.39,0.05,177.81,111.36,66.45
+ORD-10759,2025-04-09,Asia Pacific,India,Electronics,4K Monitor,Consumer,Online,3,405.55,0.1,1094.99,882.0,212.99
+ORD-10760,2025-04-09,Asia Pacific,India,Office Supplies,Notebook Pack,Consumer,Online,2,18.05,0.05,34.3,16.2,18.1
+ORD-10761,2025-04-09,North America,United States,Software,Analytics Suite,Small Business,Retail,1,894.3,0.0,894.3,270.0,624.3
+ORD-10762,2025-04-10,North America,United States,Electronics,Laptop Pro,Small Business,Retail,5,1220.74,0.1,5493.33,4320.0,1173.33
+ORD-10763,2025-04-10,North America,Canada,Electronics,4K Monitor,Corporate,Partner,2,402.29,0.0,804.58,588.0,216.58
+ORD-10764,2025-04-11,North America,Canada,Electronics,Wireless Earbuds,Consumer,Retail,1,152.64,0.0,152.64,82.5,70.14
+ORD-10765,2025-04-12,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,1,149.21,0.0,149.21,82.5,66.71
+ORD-10766,2025-04-14,Europe,France,Software,Analytics Suite,Consumer,Partner,2,897.43,0.05,1705.12,540.0,1165.12
+ORD-10767,2025-04-14,North America,Canada,Electronics,Laptop Pro,Corporate,Online,1,1236.06,0.05,1174.26,864.0,310.26
+ORD-10768,2025-04-15,Europe,United Kingdom,Software,Security Plan,Corporate,Online,5,293.22,0.15,1246.19,480.0,766.19
+ORD-10769,2025-04-18,North America,Canada,Office Supplies,Ink Cartridge,Small Business,Online,2,63.82,0.0,127.64,74.24,53.4
+ORD-10770,2025-04-18,Europe,Germany,Office Supplies,Ink Cartridge,Consumer,Online,3,65.01,0.15,165.78,111.36,54.42
+ORD-10771,2025-04-18,Asia Pacific,India,Furniture,Ergo Chair,Corporate,Partner,2,337.89,0.0,675.78,442.0,233.78
+ORD-10772,2025-04-19,North America,Canada,Electronics,4K Monitor,Consumer,Partner,6,412.31,0.1,2226.47,1764.0,462.47
+ORD-10773,2025-04-19,Europe,France,Office Supplies,Notebook Pack,Corporate,Online,6,18.3,0.0,109.8,48.6,61.2
+ORD-10774,2025-04-20,North America,Canada,Furniture,Bookshelf,Consumer,Retail,6,175.51,0.0,1053.06,648.0,405.06
+ORD-10775,2025-04-20,Europe,United Kingdom,Electronics,Wireless Earbuds,Corporate,Retail,2,153.02,0.1,275.44,165.0,110.44
+ORD-10776,2025-04-20,Asia Pacific,Australia,Software,Security Plan,Corporate,Partner,3,293.45,0.1,792.31,288.0,504.31
+ORD-10777,2025-04-21,Latin America,Brazil,Electronics,Wireless Earbuds,Corporate,Online,6,140.9,0.1,760.86,495.0,265.86
+ORD-10778,2025-04-21,Asia Pacific,Australia,Furniture,Bookshelf,Consumer,Online,2,181.96,0.1,327.53,216.0,111.53
+ORD-10779,2025-04-22,Europe,Germany,Office Supplies,Desk Organizer,Corporate,Online,3,32.42,0.1,87.53,48.0,39.53
+ORD-10780,2025-04-22,Europe,France,Furniture,Ergo Chair,Small Business,Partner,2,333.51,0.05,633.67,442.0,191.67
+ORD-10781,2025-04-24,Latin America,Mexico,Electronics,Wireless Earbuds,Consumer,Partner,5,143.3,0.0,716.5,412.5,304.0
+ORD-10782,2025-04-25,Latin America,Mexico,Office Supplies,Notebook Pack,Consumer,Online,3,18.4,0.0,55.2,24.3,30.9
+ORD-10783,2025-04-26,Asia Pacific,Japan,Office Supplies,Ink Cartridge,Consumer,Partner,1,60.28,0.1,54.25,37.12,17.13
+ORD-10784,2025-04-27,North America,United States,Software,Analytics Suite,Consumer,Online,3,870.06,0.0,2610.18,810.0,1800.18
+ORD-10785,2025-04-28,Asia Pacific,Japan,Electronics,Smart Watch,Consumer,Retail,1,251.25,0.0,251.25,161.2,90.05
+ORD-10786,2025-04-28,Europe,United Kingdom,Electronics,Smart Watch,Consumer,Online,4,260.34,0.0,1041.36,644.8,396.56
+ORD-10787,2025-04-28,North America,United States,Office Supplies,Ink Cartridge,Corporate,Retail,2,62.55,0.0,125.1,74.24,50.86
+ORD-10788,2025-04-29,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,4,60.15,0.2,192.48,148.48,44.0
+ORD-10789,2025-04-29,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Retail,2,18.55,0.05,35.24,16.2,19.04
+ORD-10790,2025-04-29,Europe,United Kingdom,Furniture,Bookshelf,Consumer,Retail,3,182.74,0.1,493.4,324.0,169.4
+ORD-10791,2025-04-30,Europe,United Kingdom,Office Supplies,Ink Cartridge,Consumer,Online,1,63.73,0.05,60.54,37.12,23.42
+ORD-10792,2025-04-30,Asia Pacific,Australia,Office Supplies,Desk Organizer,Corporate,Online,3,30.94,0.2,74.26,48.0,26.26
+ORD-10793,2025-04-30,Europe,United Kingdom,Furniture,Bookshelf,Corporate,Online,4,177.92,0.1,640.51,432.0,208.51
+ORD-10794,2025-05-01,Latin America,Mexico,Office Supplies,Desk Organizer,Corporate,Retail,3,31.74,0.2,76.18,48.0,28.18
+ORD-10795,2025-05-02,North America,United States,Office Supplies,Desk Organizer,Consumer,Partner,2,31.56,0.1,56.81,32.0,24.81
+ORD-10796,2025-05-02,Europe,France,Furniture,Bookshelf,Consumer,Retail,2,179.96,0.0,359.92,216.0,143.92
+ORD-10797,2025-05-03,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,3,153.32,0.2,367.97,247.5,120.47
+ORD-10798,2025-05-03,Asia Pacific,India,Software,Analytics Suite,Corporate,Partner,6,915.01,0.1,4941.05,1620.0,3321.05
+ORD-10799,2025-05-04,North America,United States,Electronics,Smart Watch,Corporate,Partner,6,244.56,0.15,1247.26,967.2,280.06
+ORD-10800,2025-05-04,North America,Canada,Software,Analytics Suite,Corporate,Online,7,913.12,0.1,5752.66,1890.0,3862.66
+ORD-10801,2025-05-04,Europe,France,Furniture,Ergo Chair,Corporate,Retail,4,342.28,0.0,1369.12,884.0,485.12
+ORD-10802,2025-05-04,North America,United States,Office Supplies,Notebook Pack,Consumer,Retail,1,18.02,0.0,18.02,8.1,9.92
+ORD-10803,2025-05-05,North America,Canada,Electronics,4K Monitor,Corporate,Online,4,424.38,0.0,1697.52,1176.0,521.52
+ORD-10804,2025-05-07,Asia Pacific,India,Office Supplies,Ink Cartridge,Corporate,Retail,1,64.52,0.0,64.52,37.12,27.4
+ORD-10805,2025-05-09,North America,United States,Furniture,Ergo Chair,Consumer,Online,3,335.43,0.1,905.66,663.0,242.66
+ORD-10806,2025-05-09,Europe,Germany,Electronics,4K Monitor,Consumer,Retail,6,433.26,0.15,2209.63,1764.0,445.63
+ORD-10807,2025-05-09,North America,United States,Office Supplies,Ink Cartridge,Corporate,Partner,3,61.94,0.0,185.82,111.36,74.46
+ORD-10808,2025-05-10,Europe,France,Software,Security Plan,Corporate,Online,2,283.89,0.15,482.61,192.0,290.61
+ORD-10809,2025-05-11,North America,United States,Furniture,Ergo Chair,Corporate,Partner,2,372.72,0.0,745.44,442.0,303.44
+ORD-10810,2025-05-11,Asia Pacific,Australia,Electronics,Smart Watch,Corporate,Online,2,268.79,0.1,483.82,322.4,161.42
+ORD-10811,2025-05-13,North America,United States,Electronics,Laptop Pro,Small Business,Retail,1,1186.84,0.2,949.47,864.0,85.47
+ORD-10812,2025-05-13,North America,United States,Office Supplies,Ink Cartridge,Small Business,Retail,3,63.84,0.05,181.94,111.36,70.58
+ORD-10813,2025-05-14,North America,United States,Furniture,Bookshelf,Consumer,Online,1,172.91,0.0,172.91,108.0,64.91
+ORD-10814,2025-05-14,Asia Pacific,Japan,Furniture,Bookshelf,Consumer,Retail,3,181.05,0.1,488.84,324.0,164.84
+ORD-10815,2025-05-15,Asia Pacific,Japan,Office Supplies,Notebook Pack,Corporate,Retail,4,17.8,0.2,56.96,32.4,24.56
+ORD-10816,2025-05-15,Asia Pacific,India,Electronics,Smart Watch,Consumer,Partner,5,252.15,0.1,1134.67,806.0,328.67
+ORD-10817,2025-05-15,Asia Pacific,Japan,Office Supplies,Desk Organizer,Consumer,Retail,5,33.7,0.0,168.5,80.0,88.5
+ORD-10818,2025-05-16,Asia Pacific,India,Electronics,Smart Watch,Consumer,Online,4,249.36,0.1,897.7,644.8,252.9
+ORD-10819,2025-05-16,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Online,1,18.16,0.05,17.25,8.1,9.15
+ORD-10820,2025-05-18,Asia Pacific,Australia,Office Supplies,Desk Organizer,Corporate,Online,2,32.64,0.0,65.28,32.0,33.28
+ORD-10821,2025-05-18,Europe,France,Electronics,Laptop Pro,Corporate,Retail,4,1203.72,0.05,4574.14,3456.0,1118.14
+ORD-10822,2025-05-19,North America,United States,Electronics,Wireless Earbuds,Consumer,Retail,2,152.8,0.2,244.48,165.0,79.48
+ORD-10823,2025-05-19,North America,United States,Furniture,Ergo Chair,Small Business,Online,1,337.84,0.1,304.06,221.0,83.06
+ORD-10824,2025-05-21,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Online,2,31.46,0.1,56.63,32.0,24.63
+ORD-10825,2025-05-22,Europe,France,Electronics,Smart Watch,Small Business,Retail,5,252.88,0.0,1264.4,806.0,458.4
+ORD-10826,2025-05-23,North America,Canada,Furniture,Bookshelf,Corporate,Retail,3,185.29,0.1,500.28,324.0,176.28
+ORD-10827,2025-05-23,Asia Pacific,Japan,Furniture,Bookshelf,Consumer,Partner,4,181.51,0.15,617.13,432.0,185.13
+ORD-10828,2025-05-24,Latin America,Mexico,Furniture,Bookshelf,Corporate,Retail,2,183.45,0.1,330.21,216.0,114.21
+ORD-10829,2025-05-24,Latin America,Brazil,Office Supplies,Notebook Pack,Consumer,Online,2,17.4,0.0,34.8,16.2,18.6
+ORD-10830,2025-05-24,Latin America,Brazil,Office Supplies,Notebook Pack,Corporate,Retail,3,17.49,0.0,52.47,24.3,28.17
+ORD-10831,2025-05-25,Europe,United Kingdom,Electronics,Wireless Earbuds,Corporate,Retail,1,155.34,0.15,132.04,82.5,49.54
+ORD-10832,2025-05-25,Asia Pacific,Japan,Office Supplies,Desk Organizer,Consumer,Partner,5,34.07,0.15,144.8,80.0,64.8
+ORD-10833,2025-05-26,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,4,18.34,0.05,69.69,32.4,37.29
+ORD-10834,2025-05-26,North America,Canada,Electronics,Smart Watch,Corporate,Online,3,261.85,0.05,746.27,483.6,262.67
+ORD-10835,2025-05-27,North America,United States,Furniture,Bookshelf,Corporate,Online,4,178.89,0.0,715.56,432.0,283.56
+ORD-10836,2025-05-28,Asia Pacific,India,Furniture,Ergo Chair,Corporate,Retail,3,349.87,0.05,997.13,663.0,334.13
+ORD-10837,2025-05-28,North America,United States,Furniture,Ergo Chair,Corporate,Online,4,346.73,0.1,1248.23,884.0,364.23
+ORD-10838,2025-05-29,Asia Pacific,Japan,Office Supplies,Desk Organizer,Corporate,Partner,2,31.87,0.1,57.37,32.0,25.37
+ORD-10839,2025-05-29,Europe,France,Electronics,4K Monitor,Small Business,Online,5,424.59,0.1,1910.65,1470.0,440.65
+ORD-10840,2025-05-30,North America,Canada,Office Supplies,Ink Cartridge,Corporate,Online,5,62.17,0.2,248.68,185.6,63.08
+ORD-10841,2025-06-01,Europe,Germany,Furniture,Ergo Chair,Small Business,Retail,2,337.07,0.05,640.43,442.0,198.43
+ORD-10842,2025-06-01,Asia Pacific,India,Furniture,Standing Desk,Consumer,Retail,2,610.37,0.2,976.59,830.8,145.79
+ORD-10843,2025-06-01,North America,United States,Software,Security Plan,Small Business,Partner,4,311.76,0.1,1122.34,384.0,738.34
+ORD-10844,2025-06-02,Europe,Germany,Furniture,Bookshelf,Corporate,Retail,2,178.7,0.15,303.79,216.0,87.79
+ORD-10845,2025-06-03,Asia Pacific,India,Electronics,Smart Watch,Consumer,Partner,3,264.57,0.1,714.34,483.6,230.74
+ORD-10846,2025-06-04,Latin America,Mexico,Electronics,Smart Watch,Small Business,Online,2,252.8,0.05,480.32,322.4,157.92
+ORD-10847,2025-06-06,Asia Pacific,India,Electronics,Smart Watch,Consumer,Online,4,246.54,0.1,887.54,644.8,242.74
+ORD-10848,2025-06-07,Asia Pacific,India,Furniture,Ergo Chair,Consumer,Online,2,330.8,0.1,595.44,442.0,153.44
+ORD-10849,2025-06-07,North America,Canada,Office Supplies,Notebook Pack,Consumer,Partner,3,18.26,0.05,52.04,24.3,27.74
+ORD-10850,2025-06-07,Europe,Germany,Furniture,Ergo Chair,Corporate,Online,4,324.73,0.0,1298.92,884.0,414.92
+ORD-10851,2025-06-07,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Partner,2,18.06,0.1,32.51,16.2,16.31
+ORD-10852,2025-06-09,Latin America,Brazil,Office Supplies,Notebook Pack,Small Business,Online,3,17.64,0.0,52.92,24.3,28.62
+ORD-10853,2025-06-09,North America,United States,Software,Security Plan,Consumer,Retail,2,299.52,0.1,539.14,192.0,347.14
+ORD-10854,2025-06-10,North America,Canada,Software,Analytics Suite,Small Business,Retail,2,898.9,0.0,1797.8,540.0,1257.8
+ORD-10855,2025-06-10,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,1,150.05,0.1,135.05,82.5,52.55
+ORD-10856,2025-06-10,North America,United States,Furniture,Bookshelf,Consumer,Online,5,176.25,0.0,881.25,540.0,341.25
+ORD-10857,2025-06-11,Asia Pacific,India,Office Supplies,Notebook Pack,Small Business,Online,2,17.74,0.0,35.48,16.2,19.28
+ORD-10858,2025-06-11,North America,Canada,Electronics,Laptop Pro,Consumer,Retail,3,1185.17,0.1,3199.96,2592.0,607.96
+ORD-10859,2025-06-11,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,2,66.24,0.0,132.48,74.24,58.24
+ORD-10860,2025-06-12,North America,Canada,Electronics,Wireless Earbuds,Small Business,Partner,1,143.54,0.05,136.36,82.5,53.86
+ORD-10861,2025-06-12,North America,United States,Electronics,Wireless Earbuds,Small Business,Partner,1,143.34,0.0,143.34,82.5,60.84
+ORD-10862,2025-06-13,Europe,Germany,Electronics,Wireless Earbuds,Consumer,Partner,3,148.46,0.0,445.38,247.5,197.88
+ORD-10863,2025-06-13,Europe,Germany,Office Supplies,Desk Organizer,Consumer,Online,3,33.08,0.2,79.39,48.0,31.39
+ORD-10864,2025-06-14,Europe,Germany,Electronics,Smart Watch,Consumer,Online,4,260.63,0.0,1042.52,644.8,397.72
+ORD-10865,2025-06-15,North America,Canada,Electronics,Laptop Pro,Consumer,Online,4,1215.64,0.05,4619.43,3456.0,1163.43
+ORD-10866,2025-06-16,North America,Canada,Furniture,Bookshelf,Consumer,Retail,2,169.93,0.0,339.86,216.0,123.86
+ORD-10867,2025-06-16,Asia Pacific,India,Electronics,Wireless Earbuds,Corporate,Retail,4,150.41,0.0,601.64,330.0,271.64
+ORD-10868,2025-06-17,Europe,Germany,Electronics,4K Monitor,Corporate,Online,4,432.14,0.1,1555.7,1176.0,379.7
+ORD-10869,2025-06-17,Europe,Germany,Software,Analytics Suite,Consumer,Online,3,879.99,0.0,2639.97,810.0,1829.97
+ORD-10870,2025-06-17,Asia Pacific,India,Software,Analytics Suite,Consumer,Online,3,861.0,0.0,2583.0,810.0,1773.0
+ORD-10871,2025-06-19,Europe,France,Office Supplies,Desk Organizer,Consumer,Online,7,31.8,0.0,222.6,112.0,110.6
+ORD-10872,2025-06-20,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Online,2,30.76,0.1,55.37,32.0,23.37
+ORD-10873,2025-06-20,North America,Canada,Electronics,Wireless Earbuds,Corporate,Online,2,153.03,0.05,290.76,165.0,125.76
+ORD-10874,2025-06-21,Asia Pacific,India,Electronics,Smart Watch,Corporate,Partner,2,263.12,0.0,526.24,322.4,203.84
+ORD-10875,2025-06-21,North America,United States,Office Supplies,Desk Organizer,Corporate,Retail,6,30.16,0.0,180.96,96.0,84.96
+ORD-10876,2025-06-21,Europe,Germany,Furniture,Bookshelf,Consumer,Partner,1,184.12,0.05,174.91,108.0,66.91
+ORD-10877,2025-06-21,Europe,United Kingdom,Electronics,Smart Watch,Consumer,Retail,2,259.56,0.0,519.12,322.4,196.72
+ORD-10878,2025-06-21,Asia Pacific,India,Electronics,Smart Watch,Small Business,Retail,2,257.15,0.15,437.15,322.4,114.75
+ORD-10879,2025-06-21,North America,Canada,Office Supplies,Ink Cartridge,Corporate,Retail,2,62.69,0.05,119.11,74.24,44.87
+ORD-10880,2025-06-22,Asia Pacific,Australia,Electronics,Laptop Pro,Small Business,Retail,5,1183.6,0.15,5030.3,4320.0,710.3
+ORD-10881,2025-06-22,North America,United States,Electronics,Wireless Earbuds,Small Business,Partner,3,151.48,0.0,454.44,247.5,206.94
+ORD-10882,2025-06-22,Europe,Germany,Electronics,Wireless Earbuds,Corporate,Retail,4,157.78,0.0,631.12,330.0,301.12
+ORD-10883,2025-06-22,Europe,Germany,Electronics,Laptop Pro,Consumer,Online,3,1222.19,0.0,3666.57,2592.0,1074.57
+ORD-10884,2025-06-23,North America,United States,Furniture,Ergo Chair,Corporate,Online,3,340.69,0.1,919.86,663.0,256.86
+ORD-10885,2025-06-23,North America,Canada,Electronics,Wireless Earbuds,Consumer,Partner,2,149.96,0.2,239.94,165.0,74.94
+ORD-10886,2025-06-26,Latin America,Brazil,Office Supplies,Notebook Pack,Corporate,Online,2,17.64,0.2,28.22,16.2,12.02
+ORD-10887,2025-06-26,Latin America,Brazil,Electronics,4K Monitor,Small Business,Online,4,420.9,0.0,1683.6,1176.0,507.6
+ORD-10888,2025-06-26,North America,Canada,Software,Security Plan,Corporate,Partner,3,291.13,0.1,786.05,288.0,498.05
+ORD-10889,2025-06-27,Asia Pacific,Australia,Furniture,Bookshelf,Corporate,Online,2,186.43,0.1,335.57,216.0,119.57
+ORD-10890,2025-06-27,Europe,France,Electronics,Smart Watch,Consumer,Retail,3,275.29,0.0,825.87,483.6,342.27
+ORD-10891,2025-06-28,Asia Pacific,India,Electronics,Smart Watch,Corporate,Partner,5,259.36,0.1,1167.12,806.0,361.12
+ORD-10892,2025-06-29,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Retail,2,17.86,0.0,35.72,16.2,19.52
+ORD-10893,2025-06-29,North America,United States,Office Supplies,Desk Organizer,Consumer,Retail,5,31.33,0.1,140.98,80.0,60.98
+ORD-10894,2025-06-30,Europe,Germany,Electronics,Wireless Earbuds,Consumer,Partner,2,146.33,0.0,292.66,165.0,127.66
+ORD-10895,2025-06-30,North America,United States,Electronics,Wireless Earbuds,Consumer,Retail,2,154.58,0.15,262.79,165.0,97.79
+ORD-10896,2025-07-01,North America,United States,Electronics,4K Monitor,Consumer,Online,3,414.07,0.1,1117.99,882.0,235.99
+ORD-10897,2025-07-03,Europe,Germany,Furniture,Bookshelf,Consumer,Online,2,183.47,0.05,348.59,216.0,132.59
+ORD-10898,2025-07-03,North America,United States,Office Supplies,Ink Cartridge,Consumer,Partner,3,64.84,0.15,165.34,111.36,53.98
+ORD-10899,2025-07-05,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Retail,6,18.51,0.0,111.06,48.6,62.46
+ORD-10900,2025-07-06,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Retail,4,65.42,0.0,261.68,148.48,113.2
+ORD-10901,2025-07-06,North America,Canada,Furniture,Standing Desk,Corporate,Partner,3,659.12,0.15,1680.76,1246.2,434.56
+ORD-10902,2025-07-07,Asia Pacific,Australia,Furniture,Ergo Chair,Corporate,Online,4,358.3,0.2,1146.56,884.0,262.56
+ORD-10903,2025-07-07,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Partner,5,60.36,0.0,301.8,185.6,116.2
+ORD-10904,2025-07-08,North America,United States,Software,Security Plan,Consumer,Online,4,286.11,0.0,1144.44,384.0,760.44
+ORD-10905,2025-07-09,Europe,Germany,Electronics,Smart Watch,Consumer,Retail,2,251.93,0.0,503.86,322.4,181.46
+ORD-10906,2025-07-10,Asia Pacific,Japan,Software,Analytics Suite,Corporate,Online,3,888.69,0.0,2666.07,810.0,1856.07
+ORD-10907,2025-07-10,Latin America,Mexico,Office Supplies,Notebook Pack,Corporate,Online,4,18.08,0.0,72.32,32.4,39.92
+ORD-10908,2025-07-11,Europe,United Kingdom,Furniture,Standing Desk,Consumer,Retail,5,648.59,0.15,2756.51,2077.0,679.51
+ORD-10909,2025-07-11,Asia Pacific,Japan,Office Supplies,Notebook Pack,Corporate,Partner,2,18.23,0.0,36.46,16.2,20.26
+ORD-10910,2025-07-12,North America,Canada,Office Supplies,Desk Organizer,Consumer,Online,2,31.71,0.1,57.08,32.0,25.08
+ORD-10911,2025-07-12,North America,United States,Electronics,Laptop Pro,Consumer,Retail,5,1269.25,0.05,6028.94,4320.0,1708.94
+ORD-10912,2025-07-13,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Partner,2,58.73,0.0,117.46,74.24,43.22
+ORD-10913,2025-07-13,Asia Pacific,Japan,Software,Analytics Suite,Corporate,Retail,2,900.92,0.0,1801.84,540.0,1261.84
+ORD-10914,2025-07-14,Europe,France,Office Supplies,Notebook Pack,Corporate,Retail,5,18.53,0.05,88.02,40.5,47.52
+ORD-10915,2025-07-15,Latin America,Mexico,Electronics,Laptop Pro,Small Business,Online,3,1215.66,0.0,3646.98,2592.0,1054.98
+ORD-10916,2025-07-15,Asia Pacific,India,Furniture,Ergo Chair,Consumer,Online,5,333.14,0.1,1499.13,1105.0,394.13
+ORD-10917,2025-07-16,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,4,148.94,0.1,536.18,330.0,206.18
+ORD-10918,2025-07-16,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Partner,6,64.21,0.05,366.0,222.72,143.28
+ORD-10919,2025-07-16,North America,United States,Electronics,Wireless Earbuds,Small Business,Retail,2,150.34,0.1,270.61,165.0,105.61
+ORD-10920,2025-07-17,Asia Pacific,Japan,Furniture,Bookshelf,Small Business,Online,3,174.67,0.0,524.01,324.0,200.01
+ORD-10921,2025-07-17,Europe,France,Furniture,Standing Desk,Consumer,Retail,2,627.79,0.0,1255.58,830.8,424.78
+ORD-10922,2025-07-17,Europe,United Kingdom,Furniture,Bookshelf,Small Business,Online,3,183.03,0.1,494.18,324.0,170.18
+ORD-10923,2025-07-17,Europe,United Kingdom,Software,Security Plan,Corporate,Online,1,310.27,0.0,310.27,96.0,214.27
+ORD-10924,2025-07-18,North America,Canada,Software,Analytics Suite,Consumer,Partner,4,888.56,0.0,3554.24,1080.0,2474.24
+ORD-10925,2025-07-19,Asia Pacific,Japan,Office Supplies,Desk Organizer,Corporate,Online,2,31.98,0.05,60.76,32.0,28.76
+ORD-10926,2025-07-21,North America,United States,Electronics,Smart Watch,Consumer,Online,2,270.59,0.0,541.18,322.4,218.78
+ORD-10927,2025-07-21,Europe,France,Furniture,Ergo Chair,Small Business,Retail,2,352.39,0.05,669.54,442.0,227.54
+ORD-10928,2025-07-21,North America,United States,Electronics,Laptop Pro,Consumer,Online,3,1232.71,0.0,3698.13,2592.0,1106.13
+ORD-10929,2025-07-22,North America,United States,Electronics,Smart Watch,Consumer,Online,2,266.11,0.0,532.22,322.4,209.82
+ORD-10930,2025-07-22,Asia Pacific,Australia,Furniture,Bookshelf,Small Business,Online,3,181.57,0.0,544.71,324.0,220.71
+ORD-10931,2025-07-22,North America,Canada,Electronics,4K Monitor,Corporate,Partner,3,436.62,0.0,1309.86,882.0,427.86
+ORD-10932,2025-07-23,Europe,Germany,Software,Security Plan,Corporate,Retail,2,306.49,0.2,490.38,192.0,298.38
+ORD-10933,2025-07-23,Latin America,Mexico,Electronics,Laptop Pro,Consumer,Online,5,1113.09,0.15,4730.63,4320.0,410.63
+ORD-10934,2025-07-23,Asia Pacific,India,Office Supplies,Desk Organizer,Small Business,Partner,3,32.52,0.0,97.56,48.0,49.56
+ORD-10935,2025-07-23,Asia Pacific,India,Software,Security Plan,Consumer,Online,5,295.81,0.05,1405.1,480.0,925.1
+ORD-10936,2025-07-24,Asia Pacific,Japan,Software,Security Plan,Consumer,Retail,3,289.54,0.0,868.62,288.0,580.62
+ORD-10937,2025-07-24,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Online,4,146.45,0.0,585.8,330.0,255.8
+ORD-10938,2025-07-25,Asia Pacific,India,Electronics,Smart Watch,Consumer,Online,2,268.86,0.1,483.95,322.4,161.55
+ORD-10939,2025-07-25,Latin America,Brazil,Electronics,Wireless Earbuds,Consumer,Online,5,149.47,0.1,672.62,412.5,260.12
+ORD-10940,2025-07-26,Europe,France,Software,Analytics Suite,Corporate,Online,5,883.1,0.0,4415.5,1350.0,3065.5
+ORD-10941,2025-07-26,Asia Pacific,India,Electronics,Laptop Pro,Small Business,Retail,3,1097.97,0.15,2799.82,2592.0,207.82
+ORD-10942,2025-07-26,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,3,65.22,0.0,195.66,111.36,84.3
+ORD-10943,2025-07-26,North America,Canada,Software,Analytics Suite,Consumer,Partner,3,885.92,0.05,2524.87,810.0,1714.87
+ORD-10944,2025-07-27,North America,Canada,Electronics,Laptop Pro,Small Business,Online,3,1193.24,0.0,3579.72,2592.0,987.72
+ORD-10945,2025-07-27,North America,Canada,Office Supplies,Ink Cartridge,Consumer,Online,1,66.37,0.0,66.37,37.12,29.25
+ORD-10946,2025-07-27,Asia Pacific,India,Office Supplies,Ink Cartridge,Corporate,Online,3,66.35,0.0,199.05,111.36,87.69
+ORD-10947,2025-07-28,Asia Pacific,Australia,Software,Security Plan,Corporate,Retail,2,289.02,0.15,491.33,192.0,299.33
+ORD-10948,2025-07-28,Europe,France,Software,Analytics Suite,Consumer,Online,1,895.4,0.0,895.4,270.0,625.4
+ORD-10949,2025-07-28,Latin America,Brazil,Electronics,Wireless Earbuds,Small Business,Partner,3,146.74,0.2,352.18,247.5,104.68
+ORD-10950,2025-07-29,Europe,Germany,Electronics,4K Monitor,Corporate,Retail,2,416.98,0.05,792.26,588.0,204.26
+ORD-10951,2025-08-01,Europe,Germany,Furniture,Bookshelf,Consumer,Partner,4,185.67,0.2,594.14,432.0,162.14
+ORD-10952,2025-08-01,Europe,United Kingdom,Furniture,Bookshelf,Corporate,Partner,4,178.37,0.05,677.81,432.0,245.81
+ORD-10953,2025-08-02,Asia Pacific,Japan,Electronics,Smart Watch,Corporate,Partner,5,261.58,0.1,1177.11,806.0,371.11
+ORD-10954,2025-08-02,Europe,France,Office Supplies,Desk Organizer,Consumer,Online,2,31.78,0.0,63.56,32.0,31.56
+ORD-10955,2025-08-03,Europe,France,Office Supplies,Notebook Pack,Small Business,Online,2,17.28,0.1,31.1,16.2,14.9
+ORD-10956,2025-08-03,Asia Pacific,India,Office Supplies,Ink Cartridge,Consumer,Retail,1,60.31,0.1,54.28,37.12,17.16
+ORD-10957,2025-08-03,Europe,Germany,Office Supplies,Ink Cartridge,Corporate,Partner,2,63.47,0.05,120.59,74.24,46.35
+ORD-10958,2025-08-03,Europe,Germany,Office Supplies,Ink Cartridge,Corporate,Retail,4,60.75,0.1,218.7,148.48,70.22
+ORD-10959,2025-08-04,Asia Pacific,India,Furniture,Bookshelf,Corporate,Online,2,180.25,0.0,360.5,216.0,144.5
+ORD-10960,2025-08-04,North America,Canada,Electronics,4K Monitor,Corporate,Partner,3,429.56,0.15,1095.38,882.0,213.38
+ORD-10961,2025-08-06,North America,Canada,Electronics,Smart Watch,Consumer,Retail,3,262.33,0.0,786.99,483.6,303.39
+ORD-10962,2025-08-06,North America,Canada,Electronics,Wireless Earbuds,Small Business,Retail,2,144.05,0.0,288.1,165.0,123.1
+ORD-10963,2025-08-07,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Retail,4,30.93,0.0,123.72,64.0,59.72
+ORD-10964,2025-08-07,Asia Pacific,India,Office Supplies,Ink Cartridge,Consumer,Retail,1,60.58,0.05,57.55,37.12,20.43
+ORD-10965,2025-08-07,Asia Pacific,Australia,Electronics,Wireless Earbuds,Corporate,Online,3,151.9,0.0,455.7,247.5,208.2
+ORD-10966,2025-08-08,Asia Pacific,Japan,Software,Security Plan,Corporate,Online,4,290.15,0.1,1044.54,384.0,660.54
+ORD-10967,2025-08-08,Europe,Germany,Software,Security Plan,Consumer,Online,3,309.92,0.15,790.3,288.0,502.3
+ORD-10968,2025-08-08,Asia Pacific,Australia,Furniture,Bookshelf,Consumer,Retail,3,177.89,0.0,533.67,324.0,209.67
+ORD-10969,2025-08-09,Europe,Germany,Electronics,Laptop Pro,Corporate,Retail,4,1202.18,0.05,4568.28,3456.0,1112.28
+ORD-10970,2025-08-09,Europe,Germany,Furniture,Standing Desk,Small Business,Partner,2,634.52,0.05,1205.59,830.8,374.79
+ORD-10971,2025-08-10,Europe,Germany,Office Supplies,Desk Organizer,Consumer,Online,3,33.65,0.0,100.95,48.0,52.95
+ORD-10972,2025-08-10,North America,United States,Office Supplies,Desk Organizer,Consumer,Retail,2,31.41,0.0,62.82,32.0,30.82
+ORD-10973,2025-08-10,Europe,United Kingdom,Electronics,Smart Watch,Small Business,Online,4,261.56,0.1,941.62,644.8,296.82
+ORD-10974,2025-08-10,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,3,17.97,0.1,48.52,24.3,24.22
+ORD-10975,2025-08-10,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Online,1,32.55,0.15,27.67,16.0,11.67
+ORD-10976,2025-08-12,Europe,United Kingdom,Electronics,4K Monitor,Consumer,Online,2,414.69,0.0,829.38,588.0,241.38
+ORD-10977,2025-08-13,Europe,Germany,Furniture,Bookshelf,Consumer,Online,3,169.66,0.1,458.08,324.0,134.08
+ORD-10978,2025-08-13,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Small Business,Retail,3,62.46,0.0,187.38,111.36,76.02
+ORD-10979,2025-08-13,Asia Pacific,Japan,Software,Security Plan,Consumer,Partner,1,302.46,0.0,302.46,96.0,206.46
+ORD-10980,2025-08-13,North America,Canada,Furniture,Ergo Chair,Small Business,Partner,2,323.7,0.0,647.4,442.0,205.4
+ORD-10981,2025-08-16,North America,United States,Furniture,Ergo Chair,Consumer,Online,2,339.76,0.2,543.62,442.0,101.62
+ORD-10982,2025-08-17,North America,Canada,Electronics,Wireless Earbuds,Small Business,Online,6,146.43,0.1,790.72,495.0,295.72
+ORD-10983,2025-08-19,Asia Pacific,Australia,Software,Security Plan,Corporate,Partner,4,298.31,0.0,1193.24,384.0,809.24
+ORD-10984,2025-08-19,Latin America,Brazil,Furniture,Ergo Chair,Corporate,Partner,4,330.48,0.1,1189.73,884.0,305.73
+ORD-10985,2025-08-21,Europe,Germany,Electronics,Laptop Pro,Corporate,Online,3,1179.19,0.2,2830.06,2592.0,238.06
+ORD-10986,2025-08-21,North America,Canada,Electronics,4K Monitor,Consumer,Partner,5,386.59,0.0,1932.95,1470.0,462.95
+ORD-10987,2025-08-22,Europe,France,Electronics,Smart Watch,Consumer,Retail,3,261.73,0.1,706.67,483.6,223.07
+ORD-10988,2025-08-22,Latin America,Brazil,Office Supplies,Notebook Pack,Consumer,Retail,2,18.63,0.05,35.4,16.2,19.2
+ORD-10989,2025-08-23,Europe,France,Office Supplies,Ink Cartridge,Consumer,Retail,2,64.03,0.0,128.06,74.24,53.82
+ORD-10990,2025-08-25,Europe,France,Furniture,Standing Desk,Consumer,Partner,2,612.62,0.1,1102.72,830.8,271.92
+ORD-10991,2025-08-25,Europe,United Kingdom,Software,Security Plan,Corporate,Retail,5,292.41,0.1,1315.85,480.0,835.85
+ORD-10992,2025-08-25,North America,United States,Office Supplies,Ink Cartridge,Corporate,Partner,3,63.1,0.15,160.91,111.36,49.55
+ORD-10993,2025-08-26,Asia Pacific,India,Office Supplies,Ink Cartridge,Corporate,Online,2,61.63,0.15,104.77,74.24,30.53
+ORD-10994,2025-08-26,Asia Pacific,Australia,Furniture,Ergo Chair,Corporate,Online,1,328.84,0.15,279.51,221.0,58.51
+ORD-10995,2025-08-26,North America,Canada,Electronics,4K Monitor,Consumer,Online,3,427.32,0.0,1281.96,882.0,399.96
+ORD-10996,2025-08-27,Europe,France,Electronics,Laptop Pro,Consumer,Online,3,1200.13,0.15,3060.33,2592.0,468.33
+ORD-10997,2025-08-27,Europe,United Kingdom,Furniture,Bookshelf,Small Business,Online,4,182.44,0.05,693.27,432.0,261.27
+ORD-10998,2025-08-28,North America,United States,Electronics,Smart Watch,Small Business,Online,2,262.49,0.05,498.73,322.4,176.33
+ORD-10999,2025-08-28,Asia Pacific,India,Electronics,4K Monitor,Consumer,Online,2,424.27,0.2,678.83,588.0,90.83
+ORD-11000,2025-08-29,Europe,United Kingdom,Electronics,Smart Watch,Consumer,Online,3,269.99,0.0,809.97,483.6,326.37
+ORD-11001,2025-08-29,Europe,Germany,Electronics,4K Monitor,Consumer,Online,2,417.96,0.1,752.33,588.0,164.33
+ORD-11002,2025-08-30,Europe,United Kingdom,Software,Analytics Suite,Consumer,Online,3,934.05,0.15,2381.83,810.0,1571.83
+ORD-11003,2025-08-30,Europe,Germany,Electronics,4K Monitor,Small Business,Online,2,418.07,0.0,836.14,588.0,248.14
+ORD-11004,2025-08-30,Asia Pacific,India,Furniture,Standing Desk,Corporate,Partner,1,619.75,0.0,619.75,415.4,204.35
+ORD-11005,2025-08-31,North America,Canada,Office Supplies,Ink Cartridge,Corporate,Partner,2,66.35,0.05,126.06,74.24,51.82
+ORD-11006,2025-08-31,North America,United States,Furniture,Standing Desk,Corporate,Retail,4,576.37,0.0,2305.48,1661.6,643.88
+ORD-11007,2025-09-01,Latin America,Brazil,Furniture,Bookshelf,Consumer,Online,5,178.68,0.0,893.4,540.0,353.4
+ORD-11008,2025-09-02,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Retail,4,31.14,0.0,124.56,64.0,60.56
+ORD-11009,2025-09-02,North America,Canada,Electronics,4K Monitor,Consumer,Partner,2,400.64,0.05,761.22,588.0,173.22
+ORD-11010,2025-09-03,Latin America,Brazil,Office Supplies,Desk Organizer,Corporate,Online,3,30.06,0.0,90.18,48.0,42.18
+ORD-11011,2025-09-03,North America,United States,Office Supplies,Desk Organizer,Consumer,Partner,4,31.73,0.0,126.92,64.0,62.92
+ORD-11012,2025-09-03,Asia Pacific,India,Software,Analytics Suite,Consumer,Online,6,902.11,0.0,5412.66,1620.0,3792.66
+ORD-11013,2025-09-04,Asia Pacific,India,Office Supplies,Desk Organizer,Consumer,Online,5,31.77,0.1,142.97,80.0,62.97
+ORD-11014,2025-09-05,Asia Pacific,Japan,Furniture,Standing Desk,Consumer,Online,2,620.15,0.0,1240.3,830.8,409.5
+ORD-11015,2025-09-05,Asia Pacific,India,Electronics,Wireless Earbuds,Consumer,Retail,7,147.18,0.0,1030.26,577.5,452.76
+ORD-11016,2025-09-05,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,3,64.3,0.0,192.9,111.36,81.54
+ORD-11017,2025-09-05,Europe,France,Electronics,4K Monitor,Consumer,Online,2,428.03,0.0,856.06,588.0,268.06
+ORD-11018,2025-09-05,Europe,France,Furniture,Standing Desk,Small Business,Online,3,619.09,0.1,1671.54,1246.2,425.34
+ORD-11019,2025-09-06,North America,Canada,Electronics,Laptop Pro,Small Business,Retail,4,1246.35,0.15,4237.59,3456.0,781.59
+ORD-11020,2025-09-06,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,6,18.18,0.0,109.08,48.6,60.48
+ORD-11021,2025-09-07,North America,United States,Software,Analytics Suite,Small Business,Partner,2,878.6,0.1,1581.48,540.0,1041.48
+ORD-11022,2025-09-07,Europe,France,Electronics,4K Monitor,Consumer,Retail,6,452.31,0.0,2713.86,1764.0,949.86
+ORD-11023,2025-09-07,Europe,France,Furniture,Standing Desk,Small Business,Online,2,627.37,0.05,1192.0,830.8,361.2
+ORD-11024,2025-09-08,Asia Pacific,India,Furniture,Ergo Chair,Corporate,Online,4,343.36,0.0,1373.44,884.0,489.44
+ORD-11025,2025-09-08,Europe,United Kingdom,Software,Analytics Suite,Consumer,Online,3,878.47,0.15,2240.1,810.0,1430.1
+ORD-11026,2025-09-09,North America,Canada,Furniture,Ergo Chair,Small Business,Partner,1,344.0,0.0,344.0,221.0,123.0
+ORD-11027,2025-09-09,Europe,France,Furniture,Ergo Chair,Consumer,Retail,3,326.78,0.1,882.31,663.0,219.31
+ORD-11028,2025-09-09,North America,Canada,Electronics,4K Monitor,Small Business,Retail,3,418.16,0.0,1254.48,882.0,372.48
+ORD-11029,2025-09-10,Asia Pacific,Australia,Electronics,Smart Watch,Corporate,Retail,5,285.28,0.0,1426.4,806.0,620.4
+ORD-11030,2025-09-11,Asia Pacific,Japan,Office Supplies,Ink Cartridge,Corporate,Partner,2,63.81,0.0,127.62,74.24,53.38
+ORD-11031,2025-09-11,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Online,4,156.32,0.05,594.02,330.0,264.02
+ORD-11032,2025-09-12,Europe,United Kingdom,Electronics,Laptop Pro,Small Business,Partner,5,1217.9,0.05,5785.02,4320.0,1465.02
+ORD-11033,2025-09-12,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Retail,3,33.0,0.0,99.0,48.0,51.0
+ORD-11034,2025-09-12,Europe,France,Software,Security Plan,Small Business,Online,3,290.67,0.15,741.21,288.0,453.21
+ORD-11035,2025-09-12,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Online,3,61.87,0.0,185.61,111.36,74.25
+ORD-11036,2025-09-12,North America,Canada,Office Supplies,Notebook Pack,Small Business,Partner,3,18.6,0.0,55.8,24.3,31.5
+ORD-11037,2025-09-13,Asia Pacific,India,Office Supplies,Desk Organizer,Consumer,Online,3,32.75,0.1,88.42,48.0,40.42
+ORD-11038,2025-09-13,Asia Pacific,Japan,Electronics,Laptop Pro,Corporate,Retail,3,1246.39,0.05,3552.21,2592.0,960.21
+ORD-11039,2025-09-13,Europe,United Kingdom,Electronics,Wireless Earbuds,Consumer,Online,3,144.78,0.15,369.19,247.5,121.69
+ORD-11040,2025-09-14,Latin America,Brazil,Electronics,4K Monitor,Consumer,Online,3,403.2,0.05,1149.12,882.0,267.12
+ORD-11041,2025-09-15,Latin America,Brazil,Furniture,Standing Desk,Corporate,Online,3,619.44,0.1,1672.49,1246.2,426.29
+ORD-11042,2025-09-15,North America,Canada,Office Supplies,Desk Organizer,Corporate,Retail,4,30.84,0.0,123.36,64.0,59.36
+ORD-11043,2025-09-15,North America,Canada,Electronics,Wireless Earbuds,Small Business,Partner,3,148.65,0.0,445.95,247.5,198.45
+ORD-11044,2025-09-16,Latin America,Brazil,Office Supplies,Ink Cartridge,Consumer,Online,2,60.2,0.0,120.4,74.24,46.16
+ORD-11045,2025-09-16,Europe,France,Software,Analytics Suite,Consumer,Online,4,876.25,0.05,3329.75,1080.0,2249.75
+ORD-11046,2025-09-17,Europe,France,Furniture,Ergo Chair,Corporate,Partner,2,342.48,0.15,582.22,442.0,140.22
+ORD-11047,2025-09-17,Europe,France,Electronics,Smart Watch,Consumer,Partner,5,265.01,0.0,1325.05,806.0,519.05
+ORD-11048,2025-09-18,Europe,Germany,Software,Security Plan,Small Business,Retail,5,303.73,0.0,1518.65,480.0,1038.65
+ORD-11049,2025-09-18,North America,Canada,Software,Security Plan,Consumer,Partner,4,297.21,0.05,1129.4,384.0,745.4
+ORD-11050,2025-09-18,North America,United States,Office Supplies,Desk Organizer,Consumer,Retail,1,32.2,0.0,32.2,16.0,16.2
+ORD-11051,2025-09-20,Asia Pacific,Japan,Software,Security Plan,Corporate,Online,2,288.22,0.0,576.44,192.0,384.44
+ORD-11052,2025-09-22,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,4,62.95,0.0,251.8,148.48,103.32
+ORD-11053,2025-09-22,North America,United States,Furniture,Standing Desk,Small Business,Retail,2,614.46,0.0,1228.92,830.8,398.12
+ORD-11054,2025-09-25,North America,United States,Furniture,Ergo Chair,Consumer,Online,1,337.31,0.2,269.85,221.0,48.85
+ORD-11055,2025-09-25,Asia Pacific,Japan,Electronics,Smart Watch,Consumer,Online,2,265.64,0.0,531.28,322.4,208.88
+ORD-11056,2025-09-26,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Online,3,18.42,0.0,55.26,24.3,30.96
+ORD-11057,2025-09-29,Latin America,Brazil,Office Supplies,Ink Cartridge,Small Business,Partner,2,63.22,0.0,126.44,74.24,52.2
+ORD-11058,2025-09-30,Asia Pacific,India,Office Supplies,Ink Cartridge,Small Business,Online,2,64.57,0.15,109.77,74.24,35.53
+ORD-11059,2025-09-30,North America,Canada,Office Supplies,Notebook Pack,Small Business,Online,5,18.33,0.0,91.65,40.5,51.15
+ORD-11060,2025-10-02,Asia Pacific,Australia,Electronics,Wireless Earbuds,Small Business,Partner,5,144.2,0.0,721.0,412.5,308.5
+ORD-11061,2025-10-03,Europe,France,Electronics,Wireless Earbuds,Consumer,Retail,6,148.01,0.0,888.06,495.0,393.06
+ORD-11062,2025-10-05,Europe,Germany,Office Supplies,Notebook Pack,Corporate,Partner,2,18.22,0.0,36.44,16.2,20.24
+ORD-11063,2025-10-05,Europe,France,Software,Analytics Suite,Consumer,Online,2,884.01,0.15,1502.82,540.0,962.82
+ORD-11064,2025-10-07,Asia Pacific,India,Office Supplies,Notebook Pack,Consumer,Retail,1,19.09,0.15,16.23,8.1,8.13
+ORD-11065,2025-10-08,Europe,United Kingdom,Electronics,Wireless Earbuds,Corporate,Online,2,155.21,0.0,310.42,165.0,145.42
+ORD-11066,2025-10-09,Europe,France,Electronics,Smart Watch,Corporate,Online,2,258.46,0.2,413.54,322.4,91.14
+ORD-11067,2025-10-10,North America,United States,Furniture,Bookshelf,Consumer,Retail,3,179.1,0.1,483.57,324.0,159.57
+ORD-11068,2025-10-11,Asia Pacific,Japan,Software,Security Plan,Corporate,Partner,2,307.0,0.0,614.0,192.0,422.0
+ORD-11069,2025-10-12,North America,Canada,Electronics,Laptop Pro,Consumer,Retail,4,1176.86,0.0,4707.44,3456.0,1251.44
+ORD-11070,2025-10-12,Asia Pacific,Australia,Office Supplies,Ink Cartridge,Consumer,Partner,4,63.24,0.15,215.02,148.48,66.54
+ORD-11071,2025-10-13,Asia Pacific,Australia,Software,Security Plan,Consumer,Online,6,301.35,0.0,1808.1,576.0,1232.1
+ORD-11072,2025-10-13,North America,Canada,Software,Analytics Suite,Consumer,Online,3,887.43,0.0,2662.29,810.0,1852.29
+ORD-11073,2025-10-14,North America,Canada,Software,Security Plan,Corporate,Partner,4,305.46,0.15,1038.56,384.0,654.56
+ORD-11074,2025-10-14,Asia Pacific,Australia,Office Supplies,Notebook Pack,Consumer,Online,1,18.54,0.2,14.83,8.1,6.73
+ORD-11075,2025-10-16,Europe,Germany,Electronics,4K Monitor,Small Business,Retail,2,424.28,0.0,848.56,588.0,260.56
+ORD-11076,2025-10-16,North America,United States,Furniture,Bookshelf,Corporate,Online,3,187.54,0.1,506.36,324.0,182.36
+ORD-11077,2025-10-17,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,8,17.91,0.0,143.28,64.8,78.48
+ORD-11078,2025-10-17,Latin America,Mexico,Electronics,Smart Watch,Consumer,Online,5,264.39,0.15,1123.66,806.0,317.66
+ORD-11079,2025-10-19,Europe,Germany,Furniture,Standing Desk,Corporate,Retail,3,633.94,0.0,1901.82,1246.2,655.62
+ORD-11080,2025-10-20,Europe,Germany,Software,Analytics Suite,Corporate,Retail,3,878.28,0.2,2107.87,810.0,1297.87
+ORD-11081,2025-10-20,Europe,United Kingdom,Office Supplies,Desk Organizer,Consumer,Online,4,31.2,0.05,118.56,64.0,54.56
+ORD-11082,2025-10-21,Europe,France,Furniture,Standing Desk,Consumer,Online,5,626.94,0.1,2821.23,2077.0,744.23
+ORD-11083,2025-10-23,Asia Pacific,India,Electronics,Smart Watch,Small Business,Partner,3,260.53,0.05,742.51,483.6,258.91
+ORD-11084,2025-10-23,Europe,Germany,Software,Security Plan,Corporate,Retail,3,297.7,0.0,893.1,288.0,605.1
+ORD-11085,2025-10-24,Asia Pacific,Japan,Office Supplies,Notebook Pack,Small Business,Retail,1,17.43,0.0,17.43,8.1,9.33
+ORD-11086,2025-10-25,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,5,17.09,0.1,76.91,40.5,36.41
+ORD-11087,2025-10-25,Europe,France,Furniture,Ergo Chair,Consumer,Online,4,322.92,0.0,1291.68,884.0,407.68
+ORD-11088,2025-10-25,Latin America,Mexico,Software,Analytics Suite,Consumer,Online,3,911.87,0.05,2598.83,810.0,1788.83
+ORD-11089,2025-10-26,North America,Canada,Office Supplies,Desk Organizer,Consumer,Retail,2,33.33,0.0,66.66,32.0,34.66
+ORD-11090,2025-10-29,North America,United States,Electronics,Smart Watch,Small Business,Retail,3,264.52,0.2,634.85,483.6,151.25
+ORD-11091,2025-10-30,Asia Pacific,Japan,Office Supplies,Notebook Pack,Consumer,Partner,3,18.19,0.0,54.57,24.3,30.27
+ORD-11092,2025-10-30,North America,Canada,Furniture,Standing Desk,Small Business,Online,3,636.15,0.0,1908.45,1246.2,662.25
+ORD-11093,2025-10-30,Europe,Germany,Furniture,Bookshelf,Corporate,Online,3,179.62,0.05,511.92,324.0,187.92
+ORD-11094,2025-10-31,Asia Pacific,Japan,Electronics,Wireless Earbuds,Corporate,Partner,5,151.33,0.1,680.99,412.5,268.49
+ORD-11095,2025-10-31,Latin America,Mexico,Office Supplies,Ink Cartridge,Small Business,Partner,3,64.37,0.1,173.8,111.36,62.44
+ORD-11096,2025-11-01,Europe,United Kingdom,Office Supplies,Ink Cartridge,Corporate,Retail,4,62.82,0.2,201.02,148.48,52.54
+ORD-11097,2025-11-01,Asia Pacific,Japan,Electronics,Smart Watch,Small Business,Online,3,265.99,0.0,797.97,483.6,314.37
+ORD-11098,2025-11-01,Asia Pacific,Japan,Office Supplies,Ink Cartridge,Small Business,Partner,2,63.74,0.0,127.48,74.24,53.24
+ORD-11099,2025-11-02,Asia Pacific,Australia,Office Supplies,Desk Organizer,Corporate,Online,4,32.41,0.0,129.64,64.0,65.64
+ORD-11100,2025-11-02,North America,United States,Office Supplies,Ink Cartridge,Consumer,Online,2,69.98,0.0,139.96,74.24,65.72
+ORD-11101,2025-11-02,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,3,17.9,0.15,45.64,24.3,21.34
+ORD-11102,2025-11-03,North America,United States,Electronics,Wireless Earbuds,Corporate,Partner,2,146.07,0.2,233.71,165.0,68.71
+ORD-11103,2025-11-03,North America,Canada,Furniture,Ergo Chair,Consumer,Online,3,347.44,0.1,938.09,663.0,275.09
+ORD-11104,2025-11-03,Europe,Germany,Software,Analytics Suite,Corporate,Online,5,870.72,0.2,3482.88,1350.0,2132.88
+ORD-11105,2025-11-04,Europe,Germany,Furniture,Bookshelf,Small Business,Retail,4,172.57,0.0,690.28,432.0,258.28
+ORD-11106,2025-11-05,North America,Canada,Furniture,Standing Desk,Corporate,Online,2,588.19,0.1,1058.74,830.8,227.94
+ORD-11107,2025-11-06,Europe,Germany,Electronics,Wireless Earbuds,Consumer,Partner,2,151.41,0.0,302.82,165.0,137.82
+ORD-11108,2025-11-06,Latin America,Mexico,Office Supplies,Desk Organizer,Corporate,Online,4,31.28,0.0,125.12,64.0,61.12
+ORD-11109,2025-11-06,North America,Canada,Office Supplies,Desk Organizer,Consumer,Online,4,32.41,0.05,123.16,64.0,59.16
+ORD-11110,2025-11-06,Asia Pacific,India,Furniture,Bookshelf,Small Business,Partner,4,183.72,0.05,698.14,432.0,266.14
+ORD-11111,2025-11-06,Europe,United Kingdom,Office Supplies,Ink Cartridge,Small Business,Online,4,68.94,0.15,234.4,148.48,85.92
+ORD-11112,2025-11-07,Latin America,Mexico,Office Supplies,Notebook Pack,Consumer,Online,3,18.14,0.1,48.98,24.3,24.68
+ORD-11113,2025-11-07,Europe,France,Electronics,Laptop Pro,Small Business,Retail,5,1263.28,0.1,5684.76,4320.0,1364.76
+ORD-11114,2025-11-08,Asia Pacific,Australia,Software,Analytics Suite,Small Business,Online,2,911.12,0.1,1640.02,540.0,1100.02
+ORD-11115,2025-11-08,North America,United States,Software,Security Plan,Consumer,Retail,3,283.69,0.05,808.52,288.0,520.52
+ORD-11116,2025-11-08,Latin America,Mexico,Office Supplies,Desk Organizer,Consumer,Online,4,31.79,0.1,114.44,64.0,50.44
+ORD-11117,2025-11-08,North America,United States,Electronics,Smart Watch,Consumer,Partner,3,276.8,0.15,705.84,483.6,222.24
+ORD-11118,2025-11-10,Asia Pacific,Japan,Furniture,Bookshelf,Small Business,Online,3,186.37,0.0,559.11,324.0,235.11
+ORD-11119,2025-11-10,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Partner,3,33.1,0.1,89.37,48.0,41.37
+ORD-11120,2025-11-10,Europe,France,Office Supplies,Desk Organizer,Consumer,Online,3,32.13,0.1,86.75,48.0,38.75
+ORD-11121,2025-11-12,Asia Pacific,Japan,Electronics,Wireless Earbuds,Corporate,Online,2,154.47,0.05,293.49,165.0,128.49
+ORD-11122,2025-11-12,Europe,France,Office Supplies,Desk Organizer,Corporate,Retail,3,33.34,0.0,100.02,48.0,52.02
+ORD-11123,2025-11-13,Europe,United Kingdom,Furniture,Ergo Chair,Consumer,Online,5,348.65,0.0,1743.25,1105.0,638.25
+ORD-11124,2025-11-14,Europe,United Kingdom,Office Supplies,Desk Organizer,Corporate,Online,5,32.19,0.05,152.9,80.0,72.9
+ORD-11125,2025-11-14,Europe,United Kingdom,Software,Analytics Suite,Consumer,Partner,2,821.78,0.2,1314.85,540.0,774.85
+ORD-11126,2025-11-14,North America,Canada,Software,Security Plan,Consumer,Online,4,292.31,0.0,1169.24,384.0,785.24
+ORD-11127,2025-11-14,Latin America,Brazil,Furniture,Standing Desk,Corporate,Online,1,634.23,0.0,634.23,415.4,218.83
+ORD-11128,2025-11-14,Europe,Germany,Software,Analytics Suite,Small Business,Retail,4,946.52,0.1,3407.47,1080.0,2327.47
+ORD-11129,2025-11-15,Europe,United Kingdom,Furniture,Ergo Chair,Small Business,Online,2,330.99,0.05,628.88,442.0,186.88
+ORD-11130,2025-11-15,Latin America,Brazil,Electronics,Wireless Earbuds,Small Business,Partner,4,148.83,0.05,565.55,330.0,235.55
+ORD-11131,2025-11-16,North America,United States,Electronics,Wireless Earbuds,Consumer,Online,6,151.03,0.05,860.87,495.0,365.87
+ORD-11132,2025-11-17,Europe,France,Software,Analytics Suite,Consumer,Retail,3,933.72,0.0,2801.16,810.0,1991.16
+ORD-11133,2025-11-17,Asia Pacific,Australia,Electronics,4K Monitor,Consumer,Online,5,404.08,0.05,1919.38,1470.0,449.38
+ORD-11134,2025-11-17,Europe,United Kingdom,Furniture,Bookshelf,Consumer,Retail,6,182.99,0.05,1043.04,648.0,395.04
+ORD-11135,2025-11-21,North America,Canada,Furniture,Ergo Chair,Consumer,Online,2,328.66,0.2,525.86,442.0,83.86
+ORD-11136,2025-11-21,North America,United States,Office Supplies,Desk Organizer,Consumer,Online,1,31.02,0.0,31.02,16.0,15.02
+ORD-11137,2025-11-22,North America,Canada,Software,Security Plan,Small Business,Partner,3,303.23,0.05,864.21,288.0,576.21
+ORD-11138,2025-11-22,North America,Canada,Office Supplies,Ink Cartridge,Small Business,Online,3,65.08,0.15,165.95,111.36,54.59
+ORD-11139,2025-11-23,North America,Canada,Electronics,Smart Watch,Small Business,Online,4,249.21,0.2,797.47,644.8,152.67
+ORD-11140,2025-11-23,North America,United States,Electronics,Laptop Pro,Small Business,Retail,3,1214.41,0.0,3643.23,2592.0,1051.23
+ORD-11141,2025-11-23,Europe,United Kingdom,Office Supplies,Notebook Pack,Corporate,Online,8,17.76,0.1,127.87,64.8,63.07
+ORD-11142,2025-11-23,Asia Pacific,Australia,Electronics,Smart Watch,Consumer,Online,5,251.62,0.1,1132.29,806.0,326.29
+ORD-11143,2025-11-25,Asia Pacific,Japan,Electronics,4K Monitor,Consumer,Partner,2,426.39,0.15,724.86,588.0,136.86
+ORD-11144,2025-11-26,North America,Canada,Electronics,Wireless Earbuds,Small Business,Retail,2,151.58,0.15,257.69,165.0,92.69
+ORD-11145,2025-11-26,North America,Canada,Software,Security Plan,Consumer,Retail,6,292.79,0.05,1668.9,576.0,1092.9
+ORD-11146,2025-11-27,North America,Canada,Furniture,Standing Desk,Small Business,Partner,3,645.34,0.2,1548.82,1246.2,302.62
+ORD-11147,2025-11-28,North America,United States,Furniture,Standing Desk,Small Business,Online,3,624.73,0.05,1780.48,1246.2,534.28
+ORD-11148,2025-11-30,North America,United States,Software,Security Plan,Corporate,Online,2,278.92,0.0,557.84,192.0,365.84
+ORD-11149,2025-11-30,North America,United States,Software,Analytics Suite,Corporate,Online,3,893.65,0.0,2680.95,810.0,1870.95
+ORD-11150,2025-11-30,Europe,Germany,Electronics,Laptop Pro,Consumer,Online,6,1159.25,0.0,6955.5,5184.0,1771.5
+ORD-11151,2025-11-30,Europe,France,Office Supplies,Ink Cartridge,Consumer,Retail,4,70.14,0.1,252.5,148.48,104.02
+ORD-11152,2025-12-01,North America,United States,Electronics,4K Monitor,Consumer,Online,5,426.97,0.1,1921.37,1470.0,451.37
+ORD-11153,2025-12-01,Europe,United Kingdom,Software,Security Plan,Small Business,Online,4,303.43,0.05,1153.03,384.0,769.03
+ORD-11154,2025-12-01,Europe,France,Electronics,Wireless Earbuds,Consumer,Online,6,152.11,0.15,775.76,495.0,280.76
+ORD-11155,2025-12-02,North America,United States,Software,Security Plan,Corporate,Retail,4,284.78,0.0,1139.12,384.0,755.12
+ORD-11156,2025-12-02,North America,Canada,Electronics,Wireless Earbuds,Consumer,Online,6,160.48,0.1,866.59,495.0,371.59
+ORD-11157,2025-12-02,Europe,Germany,Electronics,Smart Watch,Consumer,Partner,3,255.6,0.1,690.12,483.6,206.52
+ORD-11158,2025-12-03,Asia Pacific,Japan,Electronics,Laptop Pro,Corporate,Retail,2,1174.0,0.05,2230.6,1728.0,502.6
+ORD-11159,2025-12-03,Asia Pacific,Japan,Office Supplies,Ink Cartridge,Consumer,Retail,1,67.88,0.0,67.88,37.12,30.76
+ORD-11160,2025-12-03,Asia Pacific,India,Electronics,4K Monitor,Small Business,Online,4,440.06,0.1,1584.22,1176.0,408.22
+ORD-11161,2025-12-04,Asia Pacific,India,Office Supplies,Notebook Pack,Consumer,Retail,4,18.48,0.05,70.22,32.4,37.82
+ORD-11162,2025-12-04,North America,United States,Software,Security Plan,Consumer,Online,2,285.44,0.0,570.88,192.0,378.88
+ORD-11163,2025-12-06,Asia Pacific,India,Electronics,Wireless Earbuds,Corporate,Online,5,152.08,0.0,760.4,412.5,347.9
+ORD-11164,2025-12-06,Asia Pacific,India,Furniture,Ergo Chair,Consumer,Online,3,334.3,0.05,952.75,663.0,289.75
+ORD-11165,2025-12-07,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,3,16.94,0.15,43.2,24.3,18.9
+ORD-11166,2025-12-07,Asia Pacific,Australia,Software,Security Plan,Consumer,Partner,3,290.74,0.0,872.22,288.0,584.22
+ORD-11167,2025-12-07,North America,United States,Electronics,4K Monitor,Corporate,Online,5,397.19,0.0,1985.95,1470.0,515.95
+ORD-11168,2025-12-08,Latin America,Mexico,Software,Analytics Suite,Small Business,Retail,4,902.1,0.2,2886.72,1080.0,1806.72
+ORD-11169,2025-12-08,North America,Canada,Electronics,Smart Watch,Small Business,Partner,3,259.57,0.2,622.97,483.6,139.37
+ORD-11170,2025-12-08,North America,United States,Furniture,Bookshelf,Consumer,Partner,2,183.06,0.0,366.12,216.0,150.12
+ORD-11171,2025-12-09,Latin America,Mexico,Furniture,Standing Desk,Corporate,Online,4,623.77,0.2,1996.06,1661.6,334.46
+ORD-11172,2025-12-10,Asia Pacific,Japan,Electronics,Smart Watch,Small Business,Online,3,269.69,0.05,768.62,483.6,285.02
+ORD-11173,2025-12-10,North America,Canada,Electronics,4K Monitor,Consumer,Online,5,414.31,0.0,2071.55,1470.0,601.55
+ORD-11174,2025-12-11,Asia Pacific,Japan,Software,Analytics Suite,Consumer,Partner,1,887.86,0.05,843.47,270.0,573.47
+ORD-11175,2025-12-11,Europe,Germany,Furniture,Ergo Chair,Consumer,Retail,3,339.08,0.0,1017.24,663.0,354.24
+ORD-11176,2025-12-12,North America,United States,Furniture,Bookshelf,Consumer,Online,3,189.62,0.0,568.86,324.0,244.86
+ORD-11177,2025-12-13,Europe,Germany,Office Supplies,Notebook Pack,Consumer,Online,4,17.55,0.2,56.16,32.4,23.76
+ORD-11178,2025-12-16,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Online,8,18.11,0.2,115.9,64.8,51.1
+ORD-11179,2025-12-16,Europe,France,Electronics,Laptop Pro,Small Business,Online,1,1238.72,0.0,1238.72,864.0,374.72
+ORD-11180,2025-12-16,Europe,United Kingdom,Furniture,Standing Desk,Consumer,Retail,4,636.17,0.0,2544.68,1661.6,883.08
+ORD-11181,2025-12-16,Europe,United Kingdom,Furniture,Bookshelf,Corporate,Partner,3,177.3,0.1,478.71,324.0,154.71
+ORD-11182,2025-12-17,Europe,France,Office Supplies,Desk Organizer,Consumer,Online,3,29.74,0.05,84.76,48.0,36.76
+ORD-11183,2025-12-18,Europe,United Kingdom,Office Supplies,Notebook Pack,Consumer,Partner,2,18.26,0.0,36.52,16.2,20.32
+ORD-11184,2025-12-19,North America,Canada,Office Supplies,Notebook Pack,Consumer,Online,2,18.13,0.2,29.01,16.2,12.81
+ORD-11185,2025-12-21,North America,Canada,Software,Analytics Suite,Small Business,Partner,2,885.62,0.05,1682.68,540.0,1142.68
+ORD-11186,2025-12-23,Europe,United Kingdom,Office Supplies,Ink Cartridge,Corporate,Partner,2,66.06,0.0,132.12,74.24,57.88
+ORD-11187,2025-12-23,Europe,France,Furniture,Ergo Chair,Consumer,Retail,3,324.72,0.15,828.04,663.0,165.04
+ORD-11188,2025-12-23,Europe,France,Office Supplies,Notebook Pack,Consumer,Online,2,18.53,0.0,37.06,16.2,20.86
+ORD-11189,2025-12-24,North America,United States,Electronics,4K Monitor,Corporate,Retail,4,423.44,0.0,1693.76,1176.0,517.76
+ORD-11190,2025-12-25,Europe,Germany,Office Supplies,Ink Cartridge,Consumer,Retail,3,67.05,0.0,201.15,111.36,89.79
+ORD-11191,2025-12-25,Europe,France,Electronics,Smart Watch,Consumer,Online,3,254.03,0.0,762.09,483.6,278.49
+ORD-11192,2025-12-27,Asia Pacific,Australia,Electronics,Smart Watch,Consumer,Partner,2,253.76,0.0,507.52,322.4,185.12
+ORD-11193,2025-12-27,Europe,Germany,Furniture,Ergo Chair,Consumer,Partner,4,326.5,0.15,1110.1,884.0,226.1
+ORD-11194,2025-12-27,North America,United States,Office Supplies,Desk Organizer,Consumer,Online,3,31.21,0.1,84.27,48.0,36.27
+ORD-11195,2025-12-28,Europe,France,Furniture,Ergo Chair,Small Business,Online,2,322.57,0.0,645.14,442.0,203.14
+ORD-11196,2025-12-28,North America,United States,Furniture,Standing Desk,Consumer,Retail,3,605.98,0.0,1817.94,1246.2,571.74
+ORD-11197,2025-12-28,Latin America,Mexico,Electronics,Laptop Pro,Consumer,Retail,2,1169.18,0.15,1987.61,1728.0,259.61
+ORD-11198,2025-12-29,Asia Pacific,Japan,Software,Security Plan,Consumer,Online,2,290.49,0.15,493.83,192.0,301.83
+ORD-11199,2025-12-29,Europe,France,Electronics,Wireless Earbuds,Consumer,Retail,5,143.71,0.2,574.84,412.5,162.34
+ORD-11200,2025-12-30,Europe,France,Electronics,Wireless Earbuds,Small Business,Partner,1,147.5,0.1,132.75,82.5,50.25
